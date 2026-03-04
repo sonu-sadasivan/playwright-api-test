@@ -1,0 +1,50 @@
+{
+    "name": null,
+    "path": "main",
+    "elements": [
+        {
+            "uid": "30d33315-4b56-47b6-9856-20e571a13da7",
+            "componentName": "Welcome",
+            "dataSource": "{B621544E-90CF-4B5B-B55B-63688D4AFD0D}",
+            "params": {},
+            "fields": {
+                "cta2": {
+                    "value": {
+                        "href": "",
+                        "text": "Sign in",
+                        "anchor": "signIn",
+                        "linktype": "internal",
+                        "url": ""
+                    }
+                },
+                "backgroundImg": {
+                    "value": {
+                        "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/Welcome/init_bcg-2.png?iar=0&rev=10c2f34665f84ed0bb9c4ab416790cd6&hash=05A46175265481EDCB7F05213EACE012",
+                        "alt": "WelcomeGuestImg"
+                    }
+                },
+                "logo": {
+                    "value": {
+                        "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Logo/wembleysvg.png?iar=0&rev=9bdb9447fb4c452c83ce7d8440076f17&hash=79B5EBBB213EC720E2C7BC9688782F80",
+                        "alt": "WembleySvg"
+                    }
+                },
+                "heading": {
+                    "value": "HISTORY IS IN YOUR HANDS"
+                },
+                "subHeading": {
+                    "value": ""
+                },
+                "cta1": {
+                    "value": {
+                        "href": "",
+                        "text": "Create an account",
+                        "anchor": "createAnAccount",
+                        "linktype": "internal",
+                        "url": ""
+                    }
+                }
+            }
+        }
+    ]
+}

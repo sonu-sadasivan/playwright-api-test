@@ -1,0 +1,224 @@
+{
+  "teamTagId": "ck8m1cn23sukwsurgx5qakttk",
+  "pagination": {
+    "dataSource": "/api/v1/teams/ck8m1cn23sukwsurgx5qakttk/fixtures",
+    "preLoadedCount": 0,
+    "totalCount": 4,
+    "hasMore": false
+  },
+  "fixtures": [
+    {
+      "id": "jx85i5ao3wvsb8opsu0ic1sk",
+      "matchPullId": "jx85i5ao3wvsb8opsu0ic1sk",
+      "statusId": 1,
+      "status": "Fixture",
+      "statusCode": "Fixture",
+      "competition": {
+        "id": "70excpe1synn9kadnbppahdn7",
+        "name": "FIFA World Cup 2026"
+      },
+      "season": {
+        "id": "873cbl9cd9butm4air0mugxzo",
+        "name": "2026 Canada/Mexico/USA"
+      },
+      "matchInfo": {
+        "matchDay": 1,
+        "matchType": "International cup",
+        "periodId": 16,
+        "period": "PreMatch",
+        "periodCode": "PreMatch",
+        "seriesGroup": "Group L",
+        "matchTime": ""
+      },
+      "kickoffUtc": "2026-01-27T13:06:00Z",
+      "venue": {
+        "name": "AT&T Stadium"
+      },
+      "teams": {
+        "home": {
+          "score": 0,
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+            "alt": "England national football team crest"
+          }
+        },
+        "away": {
+          "score": 0,
+          "name": "Croatia",
+          "code": "HRV",
+          "teamRef": "t535",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+            "alt": "Croatia"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "id": "28702hpanr32no1vpxmxhbok4",
+      "matchPullId": "28702hpanr32no1vpxmxhbok4",
+      "statusId": 1,
+      "status": "Fixture",
+      "statusCode": "Fixture",
+      "competition": {
+        "id": "70excpe1synn9kadnbppahdn7",
+        "name": "FIFA World Cup 2026"
+      },
+      "season": {
+        "id": "873cbl9cd9butm4air0mugxzo",
+        "name": "2026 Canada/Mexico/USA"
+      },
+      "matchInfo": {
+        "matchDay": 2,
+        "matchType": "International cup",
+        "periodId": 16,
+        "period": "PreMatch",
+        "periodCode": "PreMatch",
+        "seriesGroup": "Group L",
+        "matchTime": ""
+      },
+      "kickoffUtc": "2026-01-27T13:30:00Z",
+      "venue": {
+        "name": "Gillette Stadium"
+      },
+      "teams": {
+        "home": {
+          "score": 0,
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "score": 0,
+          "name": "Ghana",
+          "code": "GHA",
+          "teamRef": "t1219",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Ghana-crest.png?rev=182141e8bd234d23af907c9494d35067",
+            "alt": "Ghana Football Association"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": [],
+      "cta1": {
+        "actionType": "internal",
+        "text": "linktext",
+        "url": ""
+      }
+    },
+    {
+      "id": "7da5vm7jrz6b800lt0gz12f4k",
+      "matchPullId": "7da5vm7jrz6b800lt0gz12f4k",
+      "statusId": 1,
+      "status": "Fixture",
+      "statusCode": "Fixture",
+      "competition": {
+        "id": "cesdwwnxbc5fmajgroc0hqzy2",
+        "name": "International Match"
+      },
+      "season": {
+        "id": "dezv8l0fzgcxtejl0dwmy1gyc",
+        "name": "2026"
+      },
+      "matchInfo": {
+        "matchDay": 0,
+        "matchType": "International cup",
+        "periodId": 16,
+        "period": "PreMatch",
+        "periodCode": "PreMatch",
+        "seriesGroup": "Friendlies 1",
+        "matchTime": ""
+      },
+      "kickoffUtc": "2026-01-28T19:00:00Z",
+      "venue": {
+        "name": "Wembley Stadium"
+      },
+      "teams": {
+        "home": {
+          "score": 0,
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "score": 0,
+          "name": "Uruguay",
+          "code": "URU",
+          "teamRef": "t837",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/uruguay-crest.png?rev=8db0c962f61e400099e9d8046787fcc8",
+            "alt": "Uruguay national football team crest"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "id": "7dvu9pni7lpkg85ruh97uq51w",
+      "matchPullId": "7dvu9pni7lpkg85ruh97uq51w",
+      "statusId": 1,
+      "status": "Fixture",
+      "statusCode": "Fixture",
+      "competition": {
+        "id": "cesdwwnxbc5fmajgroc0hqzy2",
+        "name": "Men's Senior International Friendly"
+      },
+      "season": {
+        "id": "dezv8l0fzgcxtejl0dwmy1gyc",
+        "name": "2026"
+      },
+      "matchInfo": {
+        "matchDay": 4,
+        "matchType": "International cup",
+        "periodId": 16,
+        "period": "PreMatch",
+        "periodCode": "PreMatch",
+        "seriesGroup": "International Friendly",
+        "matchTime": ""
+      },
+      "kickoffUtc": "2026-02-27T21:30:00Z",
+      "venue": {
+        "name": "Wembley Stadium"
+      },
+      "teams": {
+        "home": {
+          "score": 0,
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "score": 0,
+          "name": "Japan",
+          "code": "JPN",
+          "teamRef": "t1266",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/japan.jpg?rev=6c6429b7bbb14768a1be8070af6efe82",
+            "alt": "Japan national team logo"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    }
+  ]
+}

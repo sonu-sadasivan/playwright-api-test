@@ -1,0 +1,24 @@
+{
+  "heading": "WELCOME",
+  "subHeading": "Get closer to the action than ever, with exclusive content, live match updates and more.",
+  "logo": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/Welcome/EnglandTeamLogo.png?h=117&iar=0&w=98&rev=a78b3748ffd1460598b512d4e4cad200&hash=3D91932528810A3A17502DB30F5AAD24",
+    "alt": "England teams Logo"
+  },
+  "cta1": {
+    "actionType": "internal",
+    "action": "getStarted",
+    "text": "Get started",
+    "url": ""
+  },
+  "cta2": {
+    "actionType": "internal",
+    "action": "signIn",
+    "text": "Sign in",
+    "url": ""
+  },
+  "backgroundImg": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/Welcome/Fan_Onboarding_03.png?h=812&iar=0&w=375&rev=bdc7a671ae7d41349fa79f3da744dee8&hash=9B3DF2B30BF2EEDB777145A90B3E5CAD",
+    "alt": "Fan_Onboarding_03"
+  }
+}

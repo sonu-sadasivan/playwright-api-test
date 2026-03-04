@@ -1,0 +1,39 @@
+{
+  "name": null,
+  "path": "content-1",
+  "elements": [
+    {
+      "uid": "60a5521f-ca33-490b-ace4-d7ed29ce85ee",
+      "componentName": "ProfileDetails",
+      "dataSource": "{4C149A87-BF08-462D-A23F-26961A96511D}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "F0FC83730E7D4E33A556B4C30580E1C3",
+            "componentName": {
+              "value": "ProfileDetails"
+            }
+          },
+          "datasource": {
+            "entityId": "4C149A87BF08462DA23F26961A96511D",
+            "profileIcon": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Logo/Person.svg?rev=51e18cb37df348198462c9c46478c6b1",
+              "alt": "Person"
+            },
+            "title": {
+              "value": "JOIN THE TEAM"
+            },
+            "subText": {
+              "value": "Create an account to unlock exclusive content and more, giving you unrivalled access to the England teams"
+            },
+            "backgroundImg": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Profile-Backgrounds.png?rev=38c941e4f15b46a4a1d501231dbb496c",
+              "alt": "Profile Backgrounds"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

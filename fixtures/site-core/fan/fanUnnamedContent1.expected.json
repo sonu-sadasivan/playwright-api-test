@@ -1,0 +1,276 @@
+{
+  "name": null,
+  "path": "content-1",
+  "elements": [
+    {
+      "uid": "068225a9-b4c7-4dea-bc92-dccdfc3aeced",
+      "componentName": "MatchCentreHero",
+      "dataSource": "{6DC451E4-C660-4862-B7F6-DDCBEB536887}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "0563BEECB4904582916AC7B917E8D3AB",
+            "componentName": {
+              "value": "MatchCentreHero"
+            }
+          },
+          "datasource": {
+            "entityId": "6DC451E4C6604862B7F6DDCBEB536887",
+            "backgroundImg": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/MatchCentre/HeroImg3.jpg?rev=bbaab7d1991d43abad12806265e614c9",
+              "alt": "HeroImg3"
+            },
+            "matchList": {
+              "targetItems": [
+                {
+                  "optaMatchId": {
+                    "value": "471035"
+                  },
+                  "homeTeam": {
+                    "targetItem": {
+                      "countryName": {
+                        "value": "England"
+                      },
+                      "countryCode": {
+                        "value": "ENG"
+                      },
+                      "crest": {
+                        "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                        "alt": "England national football team crest"
+                      }
+                    }
+                  },
+                  "awayTeam": {
+                    "targetItem": {
+                      "countryName": {
+                        "value": "Italy"
+                      },
+                      "countryCode": {
+                        "value": "ITA"
+                      },
+                      "crest": {
+                        "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/italy.png?rev=0272a2eb3bf74310a49582bd690898bc",
+                        "alt": "Italy"
+                      }
+                    }
+                  },
+                  "teamTag": {
+                    "targetItems": [
+                      {
+                        "sectionName": {
+                          "value": "Women's  U19"
+                        }
+                      }
+                    ]
+                  },
+                  "kickOffDateTime": {
+                    "value": "20260202T064600Z"
+                  },
+                  "timeZoneLabel": {
+                    "value": "BST"
+                  },
+                  "competition": {
+                    "value": "UEFA Women's U19 EURO 2025"
+                  },
+                  "seriesGroup": {
+                    "value": "Round One - Group A4"
+                  },
+                  "presentedByText": {
+                    "value": "Presented By"
+                  },
+                  "partnerLogo": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/google-cloud-110x34.jpg?rev=2188488d89834097899cc8e8f726e6ba",
+                    "alt": ""
+                  },
+                  "scMatchStatus": {
+                    "targetItem": null
+                  },
+                  "matchCentreCta": {
+                    "url": "",
+                    "text": "",
+                    "linkType": "internal"
+                  },
+                  "ticketCta": {
+                    "url": "",
+                    "text": "",
+                    "linkType": "internal"
+                  },
+                  "matchReportCta": {
+                    "url": "",
+                    "text": "MATCH REPORT",
+                    "linkType": "internal"
+                  },
+                  "highlightCta": {
+                    "url": "",
+                    "text": "",
+                    "linkType": "internal"
+                  },
+                  "viewShopCta": {
+                    "url": "",
+                    "text": "",
+                    "linkType": "internal"
+                  },
+                  "liveCommentaryCta": {
+                    "url": "",
+                    "text": "",
+                    "linkType": "internal"
+                  }
+                }
+              ]
+            },
+            "isCountdownClockShow": {
+              "value": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "uid": "f41c65dd-6437-40ca-b436-e41fda40d3db",
+      "componentName": "WatchLive",
+      "dataSource": "{3AACAF49-DD67-499F-8428-BECCF19162B7}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "7950454505824FAA90FC364069EE8BC5",
+            "componentName": {
+              "value": "WatchLive"
+            }
+          },
+          "datasource": {
+            "entityId": "3AACAF49DD67499F8428BECCF19162B7",
+            "backgroundImg": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/MatchCentre/HeroImg3.jpg?rev=bbaab7d1991d43abad12806265e614c9",
+              "alt": "HeroImg3"
+            },
+            "matchList": {
+              "targetItems": [
+                {
+                  "optaMatchId": {
+                    "value": "jx85i5ao3wvsb8opsu0ic1sk"
+                  },
+                  "homeTeam": {
+                    "targetItem": {
+                      "countryName": {
+                        "value": "England"
+                      },
+                      "countryCode": {
+                        "value": "ENG"
+                      },
+                      "crest": {
+                        "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                        "alt": "England national football team crest"
+                      }
+                    }
+                  },
+                  "awayTeam": {
+                    "targetItem": {
+                      "countryName": {
+                        "value": "Croatia"
+                      },
+                      "countryCode": {
+                        "value": "HRV"
+                      },
+                      "crest": {
+                        "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+                        "alt": "Croatia"
+                      }
+                    }
+                  },
+                  "teamTag": {
+                    "targetItems": [
+                      {
+                        "sectionName": {
+                          "value": "Men's Senior"
+                        }
+                      }
+                    ]
+                  },
+                  "kickOffDateTime": {
+                    "value": "20260127T130600Z"
+                  },
+                  "timeZoneLabel": {
+                    "value": "BST"
+                  },
+                  "competition": {
+                    "value": "FIFA World Cup 2026"
+                  },
+                  "seriesGroup": {
+                    "value": "Group L"
+                  },
+                  "scMatchStatus": {
+                    "targetItem": null
+                  },
+                  "liveMatchLink": {
+                    "text": "Watch Now",
+                    "linkType": "internal",
+                    "targetItem": {
+                      "url": {
+                        "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                      },
+                      "videoId": {
+                        "value": "6385019668112"
+                      },
+                      "thumbnail": {
+                        "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/ba61e79f-cc41-4bf1-a790-1ec068d1c468/160x90/match/image.jpg"
+                      },
+                      "title": {
+                        "value": "Day 1 wrap with text 1x1"
+                      },
+                      "categoryTag": {
+                        "value": "lucy bronze,training highlights"
+                      },
+                      "duration": {
+                        "value": "42517"
+                      },
+                      "creationDate": {
+                        "value": "11/12/2025 9:47:35 PM"
+                      },
+                      "publishedDate": {
+                        "value": "11/12/2025 9:47:35 PM"
+                      },
+                      "shortDescription": {
+                        "value": "Day 1 wrap with text 1x1 Short Description"
+                      },
+                      "longDescription": {
+                        "value": "Day 1 wrap with text 1x1 Long Description"
+                      },
+                      "videoStillURL": {
+                        "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                      },
+                      "customFields": {
+                        "values": [
+                          {
+                            "name": "team",
+                            "value": "Lionesses"
+                          },
+                          {
+                            "name": "membership",
+                            "value": "All%20Memberships"
+                          },
+                          {
+                            "name": "access_type",
+                            "value": "Gated"
+                          },
+                          {
+                            "name": "category_of_content",
+                            "value": "Highlights"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "isCountdownClockShow": {
+              "value": ""
+            }
+          }
+        }
+      }
+    }
+  ]
+}

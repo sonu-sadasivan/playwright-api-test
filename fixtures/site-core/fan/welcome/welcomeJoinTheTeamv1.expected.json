@@ -1,0 +1,60 @@
+{
+  "name": null,
+  "path": "content-3",
+  "elements": [
+    {
+      "uid": "93d855fc-e58d-4510-a595-093902263208",
+      "componentName": "JoinTeams",
+      "dataSource": "{90155F52-C564-4F76-AC84-9DD598A74BB5}",
+      "params": {},
+      "fields": {
+        "caption": {
+          "value": "JOIN THE TEAM"
+        },
+        "subCaption": {
+          "value": "Create an account to see your team preference"
+        },
+        "teamsImg": {
+          "value": {
+            "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/joinTeamBanner.png?iar=0&rev=16b49429552f4a279220f265658c60c4&hash=11D48A4BE27BC33C804FA4A7FEF179D8",
+            "alt": "JoinTeam"
+          }
+        },
+        "note1": {
+          "value": "Latest news"
+        },
+        "subNote1": {
+          "value": "Keep up with your favourite teams"
+        },
+        "note2": {
+          "value": "Exclusive content"
+        },
+        "subNote2": {
+          "value": "Interviews, articles, and BTS footage"
+        },
+        "note3": {
+          "value": "Early access"
+        },
+        "subNote3": {
+          "value": "Never miss a match with ticket benefits"
+        },
+        "cta1": {
+          "value": {
+            "href": "",
+            "text": "Create an account",
+            "anchor": "createAccount",
+            "linktype": "internal"
+          }
+        },
+        "cta2": {
+          "value": {
+            "href": "",
+            "text": "Continue without an account",
+            "anchor": "continueWithoutAccount",
+            "linktype": "internal"
+          }
+        }
+      }
+    }
+  ]
+}

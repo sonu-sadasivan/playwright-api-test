@@ -1,0 +1,26 @@
+{
+  "caption": "JOIN THE TEAM",
+  "subCaption": "Create an account to see your team preference",
+  "bannerImg": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/joinTeamBanner.png?iar=0&rev=16b49429552f4a279220f265658c60c4&hash=11D48A4BE27BC33C804FA4A7FEF179D8",
+    "alt": "JoinTeam"
+  },
+  "note1": "Latest news",
+  "subNote1": "Keep up with your favourite teams",
+  "note2": "Exclusive content",
+  "subNote2": "Interviews, articles, and BTS footage",
+  "note3": "Early access",
+  "subNote3": "Never miss a match with ticket benefits",
+  "cta1": {
+    "actionType": "internal",
+    "action": "createAccount",
+    "text": "Create an account",
+    "url": ""
+  },
+  "cta2": {
+    "actionType": "internal",
+    "action": "continueWithoutAccount",
+    "text": "Continue without an account",
+    "url": ""
+  }
+}

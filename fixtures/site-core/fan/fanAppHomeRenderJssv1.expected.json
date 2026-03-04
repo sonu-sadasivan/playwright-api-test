@@ -1,0 +1,3749 @@
+{
+  "sitecore": {
+    "context": {
+      "visitorIdentificationTimestamp": 639062255610654500,
+      "pageEditing": false,
+      "site": {
+        "name": null
+      },
+      "pageState": "normal",
+      "language": "en",
+      "itemPath": "/FanAppHome"
+    },
+    "route": {
+      "name": "FanAppHome",
+      "displayName": "FanAppHome",
+      "fields": {
+        "Logo": {
+          "value": {}
+        },
+        "PrimarySponsorSecond": [],
+        "PrimarySponsor": [],
+        "SecondarySponsor": [],
+        "Browser Title": {
+          "value": "FANHomepage"
+        },
+        "Menu Title": {
+          "value": "FANHomepage"
+        },
+        "Include in Menu": {
+          "value": true
+        },
+        "Include in Sitemap": {
+          "value": false
+        },
+        "PageCacheDuration": {
+          "value": 600
+        },
+        "OpenGraphDescription": {
+          "value": ""
+        },
+        "OpenGraphTitle": {
+          "value": ""
+        },
+        "OpenGraphImage": {
+          "value": {}
+        },
+        "TwitterDescription": {
+          "value": ""
+        },
+        "TwitterImage": {
+          "value": {}
+        },
+        "TwitterTitle": {
+          "value": ""
+        },
+        "Description": {
+          "value": ""
+        },
+        "Keywords": {
+          "value": ""
+        },
+        "SEOCanonical": {
+          "value": ""
+        },
+        "SEOPageTitle": {
+          "value": "The website for the English football association, The FA Cup and The England football team"
+        },
+        "SEORedirect": {
+          "value": false
+        },
+        "SEORedirectTarget": {
+          "value": ""
+        },
+        "GeoTAG": {
+          "value": ""
+        },
+        "SchemaMarkupScript": {
+          "value": ""
+        },
+        "GoogleSchemaMarkUp": {
+          "value": ""
+        },
+        "Taxonomy": [
+          {
+            "id": "9dccdc86-09ae-4c6b-9f0e-339d4d3e613c",
+            "url": "/Shared-Content/Reference-Data/Taxonomy/England",
+            "name": "England",
+            "displayName": "England",
+            "fields": {
+              "RelatedPersonalizationProfile": null,
+              "SectionName": {
+                "value": "England"
+              },
+              "SectionHomeItem": null,
+              "DisplayName": {
+                "value": "England"
+              },
+              "Label": {
+                "value": ""
+              },
+              "ExcludeFromFilter": {
+                "value": false
+              },
+              "DescriptiveText": {
+                "value": ""
+              },
+              "IsCorrectAnswer": {
+                "value": false
+              },
+              "OptionClass": {
+                "value": ""
+              }
+            }
+          }
+        ]
+      },
+      "databaseName": "web",
+      "deviceId": "fe5d7fdf-89c0-4d99-9aa3-b5fbd009c9f3",
+      "itemId": "3a3d2e11-cdbb-4263-8a8e-b28560ac4fca",
+      "itemLanguage": "en",
+      "itemVersion": 1,
+      "layoutId": "3017ce6e-9d7b-428f-aa55-ee063cdc6f4a",
+      "templateId": "9c1e30a0-8691-4ad4-bef0-e1f446eef8f3",
+      "templateName": "Homepage",
+      "placeholders": {
+        "main": [
+          {
+            "uid": "f93bcceb-6f3d-4189-8540-bbb328e3b521",
+            "componentName": "MatchDay",
+            "dataSource": "",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "ED538FB5DF5442BD96C7AC64897FE527",
+                  "componentName": {
+                    "value": "MatchDay"
+                  }
+                },
+                "item": null
+              }
+            }
+          },
+          {
+            "uid": "7beee9fa-c12c-4200-9d82-d5763d86ecfc",
+            "componentName": "NonMatchdayHeader",
+            "dataSource": "{C5E25FCC-358A-4CCE-A5D4-8943C34E1116}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "52E34C7CA3964F02817747277BFEE27E",
+                  "componentName": {
+                    "value": "NonMatchdayHeader"
+                  }
+                },
+                "item": {
+                  "entityId": "C5E25FCC358A4CCEA5D48943C34E1116",
+                  "backgroundImage": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/Homefeed_background.png?rev=95f0676812754a249a881ada0ee6a16d",
+                    "alt": "Homefeed_background"
+                  },
+                  "matchList": {
+                    "targetItems": [
+                      {
+                        "optaMatchId": {
+                          "value": "jx85i5ao3wvsb8opsu0ic1sk"
+                        },
+                        "homeTeam": {
+                          "targetItem": {
+                            "countryCode": {
+                              "value": "ENG"
+                            },
+                            "countryName": {
+                              "value": "England"
+                            },
+                            "crest": {
+                              "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                              "alt": "England national football team crest"
+                            }
+                          }
+                        },
+                        "awayTeam": {
+                          "targetItem": {
+                            "countryCode": {
+                              "value": "HRV"
+                            },
+                            "countryName": {
+                              "value": "Croatia"
+                            },
+                            "crest": {
+                              "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+                              "alt": "Croatia"
+                            }
+                          }
+                        },
+                        "backgroundImage": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/CommercialBlockMatch.jpg?rev=05696bafe9b0479ebb3f304d8c64aab8",
+                          "alt": "MatchBackground"
+                        },
+                        "seriesGroup": {
+                          "value": "Group L"
+                        },
+                        "competition": {
+                          "value": "FIFA World Cup 2026"
+                        },
+                        "matchReportCta": {
+                          "url": "",
+                          "text": "Match Report",
+                          "linkType": "internal",
+                          "anchor": "goToMatchReport"
+                        },
+                        "matchPreviewCta": {
+                          "url": "",
+                          "text": "Match Centre",
+                          "linkType": "internal",
+                          "anchor": "goToMatchCentre"
+                        },
+                        "matchCentreCta": {
+                          "url": "",
+                          "text": "Match Centre",
+                          "linkType": "internal",
+                          "anchor": "goToMatchCentre"
+                        },
+                        "highlightCta": {
+                          "url": "",
+                          "text": "Highlights",
+                          "linkType": "internal",
+                          "anchor": "goToHighlights"
+                        },
+                        "ticketCta": {
+                          "url": "https://eng.football/oc65tq",
+                          "text": "Buy Tickets Now",
+                          "linkType": "external"
+                        },
+                        "liveMatchCta": {
+                          "url": "https://cdn-test.englandfootball.com/-/media/Brightcove/Demo-Brightcove-Account/Videos/2025/11/12/21/55/DAY-1-WRAP-WITH-TEXT-1x1.ashx?rev=5ae611416f9b4585bbc0df7641eaf4e0",
+                          "text": "Watch Now",
+                          "linkType": "internal",
+                          "anchor": "watchNow"
+                        },
+                        "kickOffDateTime": {
+                          "value": "20260127T130600Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "England Men's Senior Team"
+                              }
+                            }
+                          ]
+                        },
+                        "liveOnLabel": {
+                          "value": "Live on"
+                        },
+                        "timeZoneLabel": {
+                          "value": "BST"
+                        }
+                      },
+                      {
+                        "optaMatchId": {
+                          "value": "7dvu9pni7lpkg85ruh97uq51w"
+                        },
+                        "homeTeam": {
+                          "targetItem": {
+                            "countryCode": {
+                              "value": "ENG"
+                            },
+                            "countryName": {
+                              "value": "England"
+                            },
+                            "crest": {
+                              "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandFootball.png?rev=e048b91e25814604ac14b23bd1d1b08a",
+                              "alt": "EnglandFootball"
+                            }
+                          }
+                        },
+                        "awayTeam": {
+                          "targetItem": {
+                            "countryCode": {
+                              "value": "JPN"
+                            },
+                            "countryName": {
+                              "value": "Japan"
+                            },
+                            "crest": {
+                              "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/japan.jpg?rev=6c6429b7bbb14768a1be8070af6efe82",
+                              "alt": "Japan national team logo"
+                            }
+                          }
+                        },
+                        "backgroundImage": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/FanApp/FixtureMatch/BackgroundImg/Image1.png?rev=6648f5e0ccf04a5f9cd36f8668c3e9f6",
+                          "alt": "backgroundImg"
+                        },
+                        "seriesGroup": {
+                          "value": "International Friendly"
+                        },
+                        "competition": {
+                          "value": "Men's Senior International Friendly"
+                        },
+                        "matchReportCta": {
+                          "url": "",
+                          "text": "Match Report",
+                          "linkType": "internal",
+                          "anchor": "goToMatchReport"
+                        },
+                        "matchPreviewCta": {
+                          "url": "",
+                          "text": "Match Centre",
+                          "linkType": "internal",
+                          "anchor": "goToMatchCentre"
+                        },
+                        "matchCentreCta": {
+                          "url": "",
+                          "text": "Match Centre",
+                          "linkType": "internal",
+                          "anchor": "goToMatchCentre"
+                        },
+                        "highlightCta": {
+                          "url": "",
+                          "text": "Highlights",
+                          "linkType": "internal",
+                          "anchor": "goToHighlights"
+                        },
+                        "ticketCta": {
+                          "url": "https://eng.football/12322e",
+                          "text": "GET TICKETS",
+                          "linkType": "external"
+                        },
+                        "liveMatchCta": {
+                          "url": "https://cdn-test.englandfootball.com/-/media/Brightcove/Demo-Brightcove-Account/Videos/2025/11/12/21/55/Eng-vs-Aus-pitchside-Lucy-Bronze-goal-1x1.ashx?rev=a2bad2ba74834aa0855588a237c3a475",
+                          "text": "Watch Now",
+                          "linkType": "internal",
+                          "anchor": "watchNow"
+                        },
+                        "kickOffDateTime": {
+                          "value": "20260205T213000Z"
+                        },
+                        "category": {
+                          "targetItems": []
+                        },
+                        "liveOnLabel": {
+                          "value": "Live on"
+                        },
+                        "timeZoneLabel": {
+                          "value": "BST"
+                        }
+                      }
+                    ]
+                  },
+                  "carouselItems": {
+                    "targetItems": [
+                      {
+                        "videoType": {
+                          "value": "RelatedVideo"
+                        },
+                        "video": {
+                          "targetItems": [
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385019961112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/160x90/6s272ms/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Eng vs Aus pitchside Lucy Bronze goal 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior"
+                              },
+                              "duration": {
+                                "value": "12544"
+                              },
+                              "linkURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "linkText": {
+                                "value": "Watch Live"
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Short Description"
+                              },
+                              "longDescription": {
+                                "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Long Description "
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/1280x720/6s272ms/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "relatedVideos": {
+                          "targetItems": [
+                            {
+                              "videoId": {
+                                "value": "6385019667112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/475eebfe-56c5-494c-bcdf-25f5ae5f9d4c/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Taylor Hinds intro chat 9x16"
+                              },
+                              "categoryTag": {
+                                "value": "taylor hinds,introduction"
+                              },
+                              "duration": {
+                                "value": "36267"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/d11579b3-7db1-452e-aec5-b690350c287d/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "England%20Women%27s%20Senior%20Team"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Free"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Generic"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385019287112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/160x90/6s720ms/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Old vs young groups 4x5"
+                              },
+                              "categoryTag": {
+                                "value": "Men's Senior"
+                              },
+                              "duration": {
+                                "value": "13440"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/1280x720/6s720ms/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Three%20Lions"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385018272112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/160x90/30s/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Match vs Aus slow mo wrapup 16x9"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior"
+                              },
+                              "duration": {
+                                "value": "60000"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/1280x720/30s/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "England%20Women%27s%20Senior%20Team"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385020429112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/2455a3dc-453a-4c96-8371-d64655794027/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Esme and Lucy picking tunes 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior,esme morgan,lucy bronze"
+                              },
+                              "duration": {
+                                "value": "22144"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": "Esme and Lucy picking tunes"
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/3236ff84-b11e-4daa-9d20-4814a306ae98/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385019668112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/ba61e79f-cc41-4bf1-a790-1ec068d1c468/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Day 1 wrap with text 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "lucy bronze,training highlights"
+                              },
+                              "duration": {
+                                "value": "42517"
+                              },
+                              "linkURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "shortDescription": {
+                                "value": "Day 1 wrap with text 1x1 Short Description"
+                              },
+                              "longDescription": {
+                                "value": "Day 1 wrap with text 1x1 Long Description"
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "liveOnLabel": {
+                          "value": ""
+                        },
+                        "playButtonImage": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Video/Play.png?rev=3192c3c4af69444ba44dcda3510b2b1d",
+                          "alt": "PlayButton"
+                        },
+                        "isNonMatchLiveVideo": {
+                          "value": ""
+                        }
+                      },
+                      {
+                        "field": {
+                          "targetItems": [
+                            {
+                              "articleId": "06F66611B49D44D6A9CB486A41D660C9",
+                              "articleURL": "/articles/2024/Mar/24/england-mens-under-19s-usa-match-report-20242403",
+                              "typeValue": {
+                                "value": "Article"
+                              },
+                              "title": {
+                                "value": "Report: USA 3-2 England MU19s"
+                              },
+                              "publishedDate": {
+                                "value": "20240324T133000Z"
+                              },
+                              "category": {
+                                "targetItems": [
+                                  {
+                                    "name": {
+                                      "value": "Men's U19"
+                                    }
+                                  },
+                                  {
+                                    "name": {
+                                      "value": "England Youth Teams"
+                                    }
+                                  },
+                                  {
+                                    "name": {
+                                      "value": "England Teams"
+                                    }
+                                  },
+                                  {
+                                    "name": {
+                                      "value": "England"
+                                    }
+                                  }
+                                ]
+                              },
+                              "readTime": {
+                                "value": "4 min read"
+                              },
+                              "image": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/March/20242403-1440-england-mu19s-usa.jpg?rev=842d6c5e81584313984c339d14132db7",
+                                "alt": "England men’s under-19s line-up vs USA"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "field": {
+                          "targetItems": [
+                            {
+                              "commercialId": "4CA581C5D251431683DE2112A4425115",
+                              "typeValue": {
+                                "value": "Commercial"
+                              },
+                              "heading": {
+                                "value": "LIONESS 2025 KIT LAUNCH"
+                              },
+                              "description": {
+                                "value": "Get your hands on the new kit from today"
+                              },
+                              "cta": {
+                                "url": "http://promotionCTA",
+                                "text": "Promotion CTA",
+                                "linkType": "external"
+                              },
+                              "image": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Homepage/promotion.png?rev=77e0cff1fe1e44c99fff3e0b0d3e52d8",
+                                "alt": "Promotionimg"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "videoType": {
+                          "value": "RelatedVideo"
+                        },
+                        "video": {
+                          "targetItems": [
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385019961112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/160x90/6s272ms/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Eng vs Aus pitchside Lucy Bronze goal 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior"
+                              },
+                              "duration": {
+                                "value": "12544"
+                              },
+                              "linkURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "linkText": {
+                                "value": "Watch Live"
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Short Description"
+                              },
+                              "longDescription": {
+                                "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Long Description "
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/1280x720/6s272ms/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "relatedVideos": {
+                          "targetItems": [
+                            {
+                              "videoId": {
+                                "value": "6385018272112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/160x90/30s/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Match vs Aus slow mo wrapup 16x9"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior"
+                              },
+                              "duration": {
+                                "value": "60000"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/1280x720/30s/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "England%20Women%27s%20Senior%20Team"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385019667112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/475eebfe-56c5-494c-bcdf-25f5ae5f9d4c/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Taylor Hinds intro chat 9x16"
+                              },
+                              "categoryTag": {
+                                "value": "taylor hinds,introduction"
+                              },
+                              "duration": {
+                                "value": "36267"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/d11579b3-7db1-452e-aec5-b690350c287d/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "England%20Women%27s%20Senior%20Team"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Free"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Generic"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385019287112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/160x90/6s720ms/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Old vs young groups 4x5"
+                              },
+                              "categoryTag": {
+                                "value": "Men's Senior"
+                              },
+                              "duration": {
+                                "value": "13440"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/1280x720/6s720ms/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Three%20Lions"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385019668112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/ba61e79f-cc41-4bf1-a790-1ec068d1c468/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Day 1 wrap with text 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "lucy bronze,training highlights"
+                              },
+                              "duration": {
+                                "value": "42517"
+                              },
+                              "linkURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "shortDescription": {
+                                "value": "Day 1 wrap with text 1x1 Short Description"
+                              },
+                              "longDescription": {
+                                "value": "Day 1 wrap with text 1x1 Long Description"
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "videoId": {
+                                "value": "6385020429112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/2455a3dc-453a-4c96-8371-d64655794027/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Esme and Lucy picking tunes 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior,esme morgan,lucy bronze"
+                              },
+                              "duration": {
+                                "value": "22144"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": "Esme and Lucy picking tunes"
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/3236ff84-b11e-4daa-9d20-4814a306ae98/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "liveOnLabel": {
+                          "value": "Live"
+                        },
+                        "playButtonImage": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Video/Play.png?rev=3192c3c4af69444ba44dcda3510b2b1d",
+                          "alt": "PlayButton"
+                        },
+                        "isNonMatchLiveVideo": {
+                          "value": "1"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "fb7ff8dc-e3e9-4157-93dd-349d351f9935",
+            "componentName": "VerticalVideo",
+            "dataSource": "{54D410DE-3EAC-4736-BF59-18158B823DC7}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "328E119C267C46A49A878DC925188282",
+                  "componentName": {
+                    "value": "VerticalVideo"
+                  }
+                },
+                "item": {
+                  "entityId": "54D410DE3EAC4736BF5918158B823DC7",
+                  "widgetId": {
+                    "value": "home_stories_top"
+                  },
+                  "maxItems": {
+                    "value": "20"
+                  },
+                  "labelField": {
+                    "targetItems": [
+                      {
+                        "label": {
+                          "value": "home_stories_top"
+                        }
+                      }
+                    ]
+                  },
+                  "typeField": {
+                    "targetItems": [
+                      {
+                        "type": {
+                          "value": "Stories"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "6d6cca14-30d8-42aa-bee1-0d1497822941",
+            "componentName": "FeaturedSpot",
+            "dataSource": "{A65B4755-E28B-412E-9464-7E08E6135EAB}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "2931B23E7B014B0080200654332129BD",
+                  "componentName": {
+                    "value": "FeaturedSpot"
+                  }
+                },
+                "item": {
+                  "entityId": "A65B4755E28B412E94647E08E6135EAB",
+                  "heading": {
+                    "value": "Featured Articles and Videos"
+                  },
+                  "featuredItems": {
+                    "targetItems": [
+                      {
+                        "videoType": {
+                          "value": "RelatedVideo"
+                        },
+                        "video": {
+                          "targetItems": [
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385019668112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/ba61e79f-cc41-4bf1-a790-1ec068d1c468/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Day 1 wrap with text 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "lucy bronze,training highlights"
+                              },
+                              "duration": {
+                                "value": "42517"
+                              },
+                              "linkURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "shortDescription": {
+                                "value": "Day 1 wrap with text 1x1 Short Description"
+                              },
+                              "longDescription": {
+                                "value": "Day 1 wrap with text 1x1 Long Description"
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "relatedVideos": {
+                          "targetItems": [
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385019667112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/475eebfe-56c5-494c-bcdf-25f5ae5f9d4c/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Taylor Hinds intro chat 9x16"
+                              },
+                              "categoryTag": {
+                                "value": "taylor hinds,introduction"
+                              },
+                              "duration": {
+                                "value": "36267"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:35 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/d11579b3-7db1-452e-aec5-b690350c287d/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "England%20Women%27s%20Senior%20Team"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Free"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Generic"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385019287112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/160x90/6s720ms/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Old vs young groups 4x5"
+                              },
+                              "categoryTag": {
+                                "value": "Men's Senior"
+                              },
+                              "duration": {
+                                "value": "13440"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/1280x720/6s720ms/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Three%20Lions"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385018272112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/160x90/30s/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Match vs Aus slow mo wrapup 16x9"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior"
+                              },
+                              "duration": {
+                                "value": "60000"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": ""
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/1280x720/30s/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "England%20Women%27s%20Senior%20Team"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385020429112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/2455a3dc-453a-4c96-8371-d64655794027/160x90/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Esme and Lucy picking tunes 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior,esme morgan,lucy bronze"
+                              },
+                              "duration": {
+                                "value": "22144"
+                              },
+                              "linkURL": {
+                                "value": ""
+                              },
+                              "linkText": {
+                                "value": ""
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": "Esme and Lucy picking tunes"
+                              },
+                              "longDescription": {
+                                "value": ""
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/3236ff84-b11e-4daa-9d20-4814a306ae98/1280x720/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "type": "BrightcoveVideo",
+                              "videoId": {
+                                "value": "6385019961112"
+                              },
+                              "thumbnail": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/160x90/6s272ms/match/image.jpg"
+                              },
+                              "title": {
+                                "value": "Eng vs Aus pitchside Lucy Bronze goal 1x1"
+                              },
+                              "categoryTag": {
+                                "value": "women's senior"
+                              },
+                              "duration": {
+                                "value": "12544"
+                              },
+                              "linkURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                              },
+                              "linkText": {
+                                "value": "Watch Live"
+                              },
+                              "creationDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "publishedDate": {
+                                "value": "11/12/2025 9:47:34 PM"
+                              },
+                              "shortDescription": {
+                                "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Short Description"
+                              },
+                              "longDescription": {
+                                "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Long Description "
+                              },
+                              "videoStillURL": {
+                                "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/1280x720/6s272ms/match/image.jpg"
+                              },
+                              "customFields": {
+                                "values": [
+                                  {
+                                    "name": "team",
+                                    "value": "Lionesses"
+                                  },
+                                  {
+                                    "name": "membership",
+                                    "value": "All%20Memberships"
+                                  },
+                                  {
+                                    "name": "access_type",
+                                    "value": "Gated"
+                                  },
+                                  {
+                                    "name": "category_of_content",
+                                    "value": "Highlights"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "liveOnLabel": {
+                          "value": "Live"
+                        },
+                        "playButtonImage": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Video/Play.png?rev=3192c3c4af69444ba44dcda3510b2b1d",
+                          "alt": "PlayButton"
+                        }
+                      },
+                      {
+                        "field": {
+                          "targetItems": [
+                            {
+                              "articleId": "02BB592BDCB240CCAA8E665F3D17189A",
+                              "articleURL": "/articles/2024/Nov/22/england-cerebral-palsy-argentina-report-20242211",
+                              "typeValue": {
+                                "value": "Article"
+                              },
+                              "title": {
+                                "value": "Report: England CP 0-0 Argentina (5-4 on pens)"
+                              },
+                              "publishedDate": {
+                                "value": "20241121T155700Z"
+                              },
+                              "category": {
+                                "targetItems": [
+                                  {
+                                    "name": {
+                                      "value": "England Cerebral Palsy"
+                                    }
+                                  },
+                                  {
+                                    "name": {
+                                      "value": "England Para Teams"
+                                    }
+                                  },
+                                  {
+                                    "name": {
+                                      "value": "England Teams"
+                                    }
+                                  },
+                                  {
+                                    "name": {
+                                      "value": "England"
+                                    }
+                                  }
+                                ]
+                              },
+                              "readTime": {
+                                "value": "3 min read"
+                              },
+                              "image": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/February/20240302-1440-england-wu17s-team-v-netherlands.jpg?rev=236ed6b446de4d8d85cdfbf9f8948715",
+                                "alt": "England WU17s line up to play Netherlands in the MIMA Cup in Spain in February 2024"
+                              },
+                              "articleSponsors": {
+                                "targetItems": [
+                                  {
+                                    "name": {
+                                      "value": "Bud Light"
+                                    },
+                                    "label": {
+                                      "value": "Presented By"
+                                    },
+                                    "icon": {
+                                      "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/bud-light-logo.png?rev=06b26b43d30e4d788e32963474cdc205",
+                                      "alt": "Bud"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "sponsors": {
+                    "targetItems": [
+                      {
+                        "name": {
+                          "value": "Barclays"
+                        },
+                        "label": {
+                          "value": "Presented By"
+                        },
+                        "icon": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/barclays-109x81.jpg?rev=9ac37f12b7be44b494ead3f0440a8df9",
+                          "alt": "Barclays"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "586e268a-cdfc-4dc3-99d5-f4e64796d900",
+            "componentName": "ArticlesCarousel",
+            "dataSource": "{8DC5DE59-FDAE-430C-B133-ACA408D82B79}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "2527A0A6A5FB4E4E87268A5026D98D33",
+                  "componentName": {
+                    "value": "ArticlesCarousel"
+                  }
+                },
+                "item": {
+                  "entityId": "8DC5DE59FDAE430CB133ACA408D82B79",
+                  "heading": {
+                    "value": "Latest News"
+                  },
+                  "articlesCarouselList": {
+                    "targetItems": [
+                      {
+                        "articleId": "06F66611B49D44D6A9CB486A41D660C9",
+                        "articleURL": "/articles/2024/Mar/24/england-mens-under-19s-usa-match-report-20242403",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "Report: USA 3-2 England MU19s"
+                        },
+                        "publishedDate": {
+                          "value": "20240324T133000Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "Men's U19"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Youth Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "4 min read"
+                        },
+                        "image": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/March/20242403-1440-england-mu19s-usa.jpg?rev=842d6c5e81584313984c339d14132db7",
+                          "alt": "England men’s under-19s line-up vs USA"
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      },
+                      {
+                        "articleId": "A9F7774525AB4F76A4591E7573117871",
+                        "articleURL": "/articles/2024/Mar/23/anthony-gordon-ezri-konsa-reaction-england-brazil-20242303",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "‘The best day of my life’ – Anthony Gordon and Ezri Konsa reflect on England debuts"
+                        },
+                        "publishedDate": {
+                          "value": "20240323T221300Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "England Men's Senior Team"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "Anthony Gordon"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "3 min read"
+                        },
+                        "image": {
+                          "src": null,
+                          "alt": ""
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      },
+                      {
+                        "articleId": "7A5E683F941A45BFBC4C46657B1E7D11",
+                        "articleURL": "/articles/2024/Mar/23/england-mens-under-17s-hungary-match-report-20242303c",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "Report: England MU17s 5-0 Hungary"
+                        },
+                        "publishedDate": {
+                          "value": "20240323T170000Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "Men's U17"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Youth Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "4 min read"
+                        },
+                        "image": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/March/20242303-1440-england-mu17s-celeb-hungary.jpg?rev=a7e9a09cbc7444b7b4574585c14861b5",
+                          "alt": "Ethan Nwaneri of England scores the third goal during the Under-17 EURO Elite Round match between England and Hungary"
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      },
+                      {
+                        "articleId": "56A525EBF03F401CA301FC94C7ADA38A",
+                        "articleURL": "/articles/2024/Mar/23/gareth-southgate-england-brazil-match-reaction-20242303",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "Gareth Southgate picks out the positives from Brazil defeat"
+                        },
+                        "publishedDate": {
+                          "value": "20240323T215500Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "England Men's Senior Team"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "2 min read"
+                        },
+                        "image": {
+                          "src": null,
+                          "alt": ""
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      }
+                    ]
+                  },
+                  "sponsors": {
+                    "targetItems": [
+                      {
+                        "name": {
+                          "value": "Google"
+                        },
+                        "label": {
+                          "value": "Presented By"
+                        },
+                        "icon": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/google-cloud-100x66.jpg?rev=14c54aa240374443ad6f2477c41584bb",
+                          "alt": "Google"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "f23de4c4-f524-4ba9-8e39-139073a0f425",
+            "componentName": "VideosCarousel",
+            "dataSource": "{B265A250-2A4E-4168-AFDD-87901451A4E6}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "F49E92B6DA62481FAF46B75645ABCB0B",
+                  "componentName": {
+                    "value": "VideosCarousel"
+                  }
+                },
+                "item": {
+                  "entityId": "B265A2502A4E4168AFDD87901451A4E6",
+                  "heading": {
+                    "value": "Top Videos"
+                  },
+                  "typeValue": {
+                    "value": "Video"
+                  },
+                  "videoCarouselList": {
+                    "targetItems": [
+                      {
+                        "videoId": {
+                          "value": "6385019668112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/ba61e79f-cc41-4bf1-a790-1ec068d1c468/160x90/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Day 1 wrap with text 1x1"
+                        },
+                        "categoryTag": {
+                          "value": "lucy bronze,training highlights"
+                        },
+                        "duration": {
+                          "value": "42517"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:35 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:35 PM"
+                        },
+                        "shortDescription": {
+                          "value": "Day 1 wrap with text 1x1 Short Description"
+                        },
+                        "longDescription": {
+                          "value": "Day 1 wrap with text 1x1 Long Description"
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Lionesses"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "videoId": {
+                          "value": "6385019961112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/160x90/6s272ms/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Eng vs Aus pitchside Lucy Bronze goal 1x1"
+                        },
+                        "categoryTag": {
+                          "value": "women's senior"
+                        },
+                        "duration": {
+                          "value": "12544"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Short Description"
+                        },
+                        "longDescription": {
+                          "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Long Description "
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/1280x720/6s272ms/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Lionesses"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "videoId": {
+                          "value": "6385020429112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/2455a3dc-453a-4c96-8371-d64655794027/160x90/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Esme and Lucy picking tunes 1x1"
+                        },
+                        "categoryTag": {
+                          "value": "women's senior,esme morgan,lucy bronze"
+                        },
+                        "duration": {
+                          "value": "22144"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": "Esme and Lucy picking tunes"
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/3236ff84-b11e-4daa-9d20-4814a306ae98/1280x720/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Lionesses"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "videoId": {
+                          "value": "6385018272112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/160x90/30s/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Match vs Aus slow mo wrapup 16x9"
+                        },
+                        "categoryTag": {
+                          "value": "women's senior"
+                        },
+                        "duration": {
+                          "value": "60000"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": ""
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/1280x720/30s/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "England%20Women%27s%20Senior%20Team"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "videoId": {
+                          "value": "6385019287112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/160x90/6s720ms/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Old vs young groups 4x5"
+                        },
+                        "categoryTag": {
+                          "value": "Men's Senior"
+                        },
+                        "duration": {
+                          "value": "13440"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": ""
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/1280x720/6s720ms/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Three%20Lions"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "sponsors": {
+                    "targetItems": [
+                      {
+                        "name": {
+                          "value": "PayPal"
+                        },
+                        "label": {
+                          "value": "Presented By"
+                        },
+                        "icon": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/paypal-100x66.png?rev=6fad3abb707e4881b55f234191142478",
+                          "alt": "PayPal"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "1a0a8556-8e1c-47f9-bf8f-88fefb089d5e",
+            "componentName": "PinnedPill",
+            "dataSource": "{5A5BDDC9-A38C-4EAC-BCBF-8A5414345A6E}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "AA7BC522224C43C68F41CDF85A018E91",
+                  "componentName": {
+                    "value": "PinnedPill"
+                  }
+                },
+                "item": {
+                  "entityId": "5A5BDDC9A38C4EACBCBF8A5414345A6E",
+                  "heading": {
+                    "value": "Get your shirt"
+                  },
+                  "subText": {
+                    "value": "Visit the shop for 10% off"
+                  },
+                  "image": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/pinnedcardimg1.jpg?rev=79a623d862d648199306995460cb9598",
+                    "alt": "PinnedPillCard1"
+                  },
+                  "cta": {
+                    "linkType": "external",
+                    "url": "https://www.englandstore.com/",
+                    "anchor": "",
+                    "text": ""
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "798d3631-85bb-43ee-b8ec-1042c58f70d0",
+            "componentName": "PinnedPill",
+            "dataSource": "{62FF55B5-D2E7-4BB9-BABB-533E31853E28}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "AA7BC522224C43C68F41CDF85A018E91",
+                  "componentName": {
+                    "value": "PinnedPill"
+                  }
+                },
+                "item": {
+                  "entityId": "62FF55B5D2E74BB9BABB533E31853E28",
+                  "heading": {
+                    "value": "Get your Lionesses tickets"
+                  },
+                  "subText": {
+                    "value": "Tickets now on sale"
+                  },
+                  "image": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/pinnedcardimg2.jpg?rev=a6f0941d85f64810bc691f2e08bf0ea4",
+                    "alt": "PinnedPillCard2"
+                  },
+                  "cta": {
+                    "linkType": "external",
+                    "url": "http://pinnedcard",
+                    "anchor": "",
+                    "text": ""
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "cb1f545c-51ca-4448-954e-a6db15ef93b4",
+            "componentName": "PinnedPill",
+            "dataSource": "{27480313-B7A3-41EB-9EC0-D0D883204B86}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "AA7BC522224C43C68F41CDF85A018E91",
+                  "componentName": {
+                    "value": "PinnedPill"
+                  }
+                },
+                "item": {
+                  "entityId": "27480313B7A341EB9EC0D0D883204B86",
+                  "heading": {
+                    "value": "Become a member"
+                  },
+                  "subText": {
+                    "value": "Join for exclusive benefits and offers"
+                  },
+                  "image": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/pinnedcardimg3.jpg?rev=c8b70b43c6a44e38ac32d17e6ea0b7dc",
+                    "alt": "PinnedPillCard3"
+                  },
+                  "cta": {
+                    "linkType": "external",
+                    "url": "http://pinnedcard",
+                    "anchor": "",
+                    "text": ""
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "ae18a7af-1d5d-4a29-9d60-f338a647bb47",
+            "componentName": "CommercialBlockMatch",
+            "dataSource": "{713B13CE-4152-4435-9C65-BB779009E5A5}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "DB08FF0673424241B353C2BDA3640C77",
+                  "componentName": {
+                    "value": "CommercialBlockMatch"
+                  }
+                },
+                "item": {
+                  "entityId": "713B13CE415244359C65BB779009E5A5",
+                  "backgroundImg": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/CommercialBlockMatch.jpg?rev=05696bafe9b0479ebb3f304d8c64aab8",
+                    "alt": "UpcomingMatches"
+                  },
+                  "category": {
+                    "targetItems": [
+                      {
+                        "name": {
+                          "value": "England Men's Senior Team"
+                        }
+                      }
+                    ]
+                  },
+                  "matchList": {
+                    "targetItems": [
+                      {
+                        "optaMatchId": {
+                          "value": "jx85i5ao3wvsb8opsu0ic1sk"
+                        },
+                        "homeTeam": {
+                          "targetItem": {
+                            "countryName": {
+                              "value": "England"
+                            },
+                            "countryCode": {
+                              "value": "ENG"
+                            },
+                            "crest": {
+                              "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                              "alt": "England national football team crest"
+                            }
+                          }
+                        },
+                        "awayTeam": {
+                          "targetItem": {
+                            "countryName": {
+                              "value": "Croatia"
+                            },
+                            "countryCode": {
+                              "value": "HRV"
+                            },
+                            "crest": {
+                              "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+                              "alt": "Croatia"
+                            }
+                          }
+                        },
+                        "seriesGroup": {
+                          "value": "Group L"
+                        },
+                        "competition": {
+                          "value": "FIFA World Cup 2026"
+                        },
+                        "ticketCta": {
+                          "url": "https://eng.football/oc65tq",
+                          "text": "Buy Tickets Now",
+                          "linkType": "external"
+                        },
+                        "kickOffDateTime": {
+                          "value": "20260127T130600Z"
+                        },
+                        "timeZoneLabel": {
+                          "value": "BST"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "c5bd6ba2-3e30-46f7-956e-579b623b06e0",
+            "componentName": "CommercialBlock",
+            "dataSource": "{F16C7928-966C-469D-A6B5-1A5222B3FCF7}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "B75952B0B47D442682D986FDD4A2E4E4",
+                  "componentName": {
+                    "value": "CommercialBlock"
+                  }
+                },
+                "item": {
+                  "entityId": "F16C7928966C469DA6B51A5222B3FCF7",
+                  "heading": {
+                    "value": "JOIN THE PRIDE"
+                  },
+                  "subText": {
+                    "value": "Become a member for exclusive benefits, discounts and early access to tickets & merch drops"
+                  },
+                  "cta": {
+                    "url": "",
+                    "text": "Find out more",
+                    "linkType": "internal",
+                    "anchor": "joinMembership"
+                  },
+                  "image": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/membership.png?rev=eb8932f74b234f5395ccb6790d0d9dde",
+                    "alt": "Membership"
+                  },
+                  "crest": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Logo/membershiplogo/membershiplogo.png?rev=3eff43ae80534fa29d40e520d4e306d9",
+                    "alt": "Logo 1"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "430e2d0a-b99c-419a-af19-6df927a34f77",
+            "componentName": "ForYou",
+            "dataSource": "",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "671CA347DB34420B96BC312E925EE9D2",
+                  "componentName": {
+                    "value": "ForYou"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "237773d3-ddcd-4a32-a3fd-f781069a71bd",
+            "componentName": "ArticlesForYou",
+            "dataSource": "",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "6CC8454C9763409380ED9D62630C7004",
+                  "componentName": {
+                    "value": "ArticlesForYou"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "70c251af-f24d-49c2-b1e4-6c1ae3d68c80",
+            "componentName": "VerticalVideo",
+            "dataSource": "{EF8519A8-B972-4F0C-BABE-F6580E01D908}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "328E119C267C46A49A878DC925188282",
+                  "componentName": {
+                    "value": "VerticalVideo"
+                  }
+                },
+                "item": {
+                  "entityId": "EF8519A8B9724F0CBABEF6580E01D908",
+                  "widgetId": {
+                    "value": "home_moments"
+                  },
+                  "maxItems": {
+                    "value": "35"
+                  },
+                  "labelField": {
+                    "targetItems": [
+                      {
+                        "label": {
+                          "value": "home_moments"
+                        }
+                      }
+                    ]
+                  },
+                  "typeField": {
+                    "targetItems": [
+                      {
+                        "type": {
+                          "value": "Reels"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "8a705c67-729d-4eaa-b0c0-135677e37bd2",
+            "componentName": "LatestVideos",
+            "dataSource": "",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "EA3BE74E73E8458FB128EE4BD3639463",
+                  "componentName": {
+                    "value": "LatestVideos"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "e3d92085-e744-47f1-8414-1a86195cf9b6",
+            "componentName": "StackedList",
+            "dataSource": "{E1CBC270-DC00-444C-B946-5599FBAC989F}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "6E32F32E41DF454D9F1AEFFE314657BE",
+                  "componentName": {
+                    "value": "StackedList"
+                  }
+                },
+                "item": {
+                  "entityId": "E1CBC270DC00444CB9465599FBAC989F",
+                  "heading": {
+                    "value": "Latest News"
+                  },
+                  "stackedArticleList": {
+                    "targetItems": [
+                      {
+                        "articleId": "02BB592BDCB240CCAA8E665F3D17189A",
+                        "articleURL": "/articles/2024/Nov/22/england-cerebral-palsy-argentina-report-20242211",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "Report: England CP 0-0 Argentina (5-4 on pens)"
+                        },
+                        "publishedDate": {
+                          "value": "20241121T155700Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "England Cerebral Palsy"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Para Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "3 min read"
+                        },
+                        "image": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/February/20240302-1440-england-wu17s-team-v-netherlands.jpg?rev=236ed6b446de4d8d85cdfbf9f8948715",
+                          "alt": "England WU17s line up to play Netherlands in the MIMA Cup in Spain in February 2024"
+                        },
+                        "articleSponsors": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "Bud Light"
+                              },
+                              "label": {
+                                "value": "Presented By"
+                              },
+                              "icon": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/bud-light-logo.png?rev=06b26b43d30e4d788e32963474cdc205",
+                                "alt": "Bud"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "articleId": "B4C9CBB698EB4868AD5E8188784632D3",
+                        "articleURL": "/articles/2024/Nov/22/england-women-to-play-spain-at-wembley-in-uefa-nations-league-20242211",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "England women to play Spain at Wembley"
+                        },
+                        "publishedDate": {
+                          "value": "20241122T110100Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "England Women's Senior Team"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "2 min read"
+                        },
+                        "image": {
+                          "src": null,
+                          "alt": ""
+                        },
+                        "articleSponsors": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "BT"
+                              },
+                              "label": {
+                                "value": "Presented By"
+                              },
+                              "icon": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/bt-100x66.jpg?rev=c58edabdea2f4ffbbb037fff6a8512b2",
+                                "alt": ""
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "Barclays"
+                              },
+                              "label": {
+                                "value": "Presented By"
+                              },
+                              "icon": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/barclays-109x81.jpg?rev=9ac37f12b7be44b494ead3f0440a8df9",
+                                "alt": "Barclays"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "articleId": "A9F7774525AB4F76A4591E7573117871",
+                        "articleURL": "/articles/2024/Mar/23/anthony-gordon-ezri-konsa-reaction-england-brazil-20242303",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "‘The best day of my life’ – Anthony Gordon and Ezri Konsa reflect on England debuts"
+                        },
+                        "publishedDate": {
+                          "value": "20240323T221300Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "England Men's Senior Team"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "Anthony Gordon"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "3 min read"
+                        },
+                        "image": {
+                          "src": null,
+                          "alt": ""
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      },
+                      {
+                        "articleId": "7A5E683F941A45BFBC4C46657B1E7D11",
+                        "articleURL": "/articles/2024/Mar/23/england-mens-under-17s-hungary-match-report-20242303c",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "Report: England MU17s 5-0 Hungary"
+                        },
+                        "publishedDate": {
+                          "value": "20240323T170000Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "Men's U17"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Youth Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "4 min read"
+                        },
+                        "image": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/March/20242303-1440-england-mu17s-celeb-hungary.jpg?rev=a7e9a09cbc7444b7b4574585c14861b5",
+                          "alt": "Ethan Nwaneri of England scores the third goal during the Under-17 EURO Elite Round match between England and Hungary"
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      },
+                      {
+                        "articleId": "71864AEFDD884A05ADC93EA02CB4A2AA",
+                        "articleURL": "/articles/2024/Mar/06/UEFA-EURO-2024-Ticketing-Update",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "UEFA EURO 2024 ticketing update"
+                        },
+                        "publishedDate": {
+                          "value": "20240306T125300Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Supporters Travel Club"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "ESTC Euro 2024"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "6 min read"
+                        },
+                        "image": {
+                          "src": null,
+                          "alt": ""
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      },
+                      {
+                        "articleId": "D2568AB0C41543FFBBB4FE289DDCA44F",
+                        "articleURL": "/articles/2024/Mar/22/england-mens-under-18s-germany-report-20240322",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "Report: England MU18s 0-0 Germany (5-3 pens)"
+                        },
+                        "publishedDate": {
+                          "value": "20240322T142100Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "Men's U18"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Youth Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "4 min read"
+                        },
+                        "image": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/March/20240322-england-mu18s-germany-finlay-herrick-470.jpg?rev=80d3b95d61644e9ca106cfbbad4b8f11",
+                          "alt": "England MU18s goalkeeper Finlay Herrick"
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      },
+                      {
+                        "articleId": "7C6DFBBAD62C4D618C1677093F6FBA9B",
+                        "articleURL": "/articles/2024/Mar/22/england-elite-league-squad-poland-report-20240322",
+                        "typeValue": {
+                          "value": "Article"
+                        },
+                        "title": {
+                          "value": "Report: Poland 1-5 England Elite League Squad"
+                        },
+                        "publishedDate": {
+                          "value": "20240322T185700Z"
+                        },
+                        "category": {
+                          "targetItems": [
+                            {
+                              "name": {
+                                "value": "Men’s U20"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Youth Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England Teams"
+                              }
+                            },
+                            {
+                              "name": {
+                                "value": "England"
+                              }
+                            }
+                          ]
+                        },
+                        "readTime": {
+                          "value": "4 min read"
+                        },
+                        "image": {
+                          "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/March/20240322-tim-iroegbunam-dane-scarlett-470.jpg?rev=c33ebe18eff547479ecd0182a6a543f8",
+                          "alt": "Tim Iroegbunam and Dane Scarlett "
+                        },
+                        "articleSponsors": {
+                          "targetItems": []
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "121894ca-a5b1-4384-acd7-a4ab3c5bbb6d",
+            "componentName": "CommercialBlock",
+            "dataSource": "{464BA7CC-4F52-4C8B-AFA6-F5078D249483}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "B75952B0B47D442682D986FDD4A2E4E4",
+                  "componentName": {
+                    "value": "CommercialBlock"
+                  }
+                },
+                "item": {
+                  "entityId": "464BA7CC4F524C8BAFA6F5078D249483",
+                  "heading": {
+                    "value": "EXCLUSIVE MERCH"
+                  },
+                  "subText": {
+                    "value": "Don’t miss the chance to get your hands on exclusive England merch directly from the store."
+                  },
+                  "cta": {
+                    "url": "https://www.englandstore.com/",
+                    "text": "Shop Now",
+                    "linkType": "external",
+                    "anchor": ""
+                  },
+                  "image": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/shop.png?rev=d3bdb9b2b3314a668a2d3588ddde3ae7",
+                    "alt": "ShopCommercial"
+                  },
+                  "crest": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Logo/FAIcon.png?rev=62aa726409264093b47676605205f5b8",
+                    "alt": "Logo"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "796de670-6fcd-4aca-91cb-6bdc44718521",
+            "componentName": "CommercialBlock",
+            "dataSource": "{723D54A2-E993-4319-93C4-5A086E703847}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "B75952B0B47D442682D986FDD4A2E4E4",
+                  "componentName": {
+                    "value": "CommercialBlock"
+                  }
+                },
+                "item": {
+                  "entityId": "723D54A2E993431993C45A086E703847",
+                  "heading": {
+                    "value": "LIONESSES"
+                  },
+                  "subText": {
+                    "value": "Become a member for exclusive benefits, discounts and early access to tickets & merch drops"
+                  },
+                  "cta": {
+                    "url": "https://buyticketsnow",
+                    "text": "Buy tickets now",
+                    "linkType": "external",
+                    "anchor": ""
+                  },
+                  "image": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/ticketing.png?rev=a494c073ede4421f823a5b9581cdfb49",
+                    "alt": "GeneralSalesCommercial"
+                  },
+                  "crest": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Logo/FAIcon.png?rev=62aa726409264093b47676605205f5b8",
+                    "alt": "Logo"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "4c05a3ff-7463-49c3-85e1-4ade1ecaef10",
+            "componentName": "FeaturedVideo",
+            "dataSource": "{05A1688A-478C-4474-B6AE-C239ADEFDF3D}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "90AADAE3C04F410198F809C39E8DB435",
+                  "componentName": {
+                    "value": "FeaturedVideo"
+                  }
+                },
+                "item": {
+                  "entityId": "05A1688A478C4474B6AEC239ADEFDF3D",
+                  "videoListFirst": {
+                    "targetItems": [
+                      {
+                        "id": "B3D569876C6F4E0786ECA5F7B1EDC5EA",
+                        "videoId": {
+                          "value": "6385019961112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/160x90/6s272ms/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Eng vs Aus pitchside Lucy Bronze goal 1x1"
+                        },
+                        "categoryTag": {
+                          "value": "women's senior"
+                        },
+                        "duration": {
+                          "value": "12544"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Short Description"
+                        },
+                        "longDescription": {
+                          "value": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Long Description "
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/1280x720/6s272ms/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Lionesses"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "relatedVideosFirst": {
+                    "targetItems": [
+                      {
+                        "id": "3087995D3A1C4DB28D9A03810D7D7238",
+                        "videoId": {
+                          "value": "6385018272112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/160x90/30s/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Match vs Aus slow mo wrapup 16x9"
+                        },
+                        "categoryTag": {
+                          "value": "women's senior"
+                        },
+                        "duration": {
+                          "value": "60000"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": ""
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/1280x720/30s/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "England%20Women%27s%20Senior%20Team"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "B3686FEEC3A340518775717892A1A3F3",
+                        "videoId": {
+                          "value": "6385019667112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/475eebfe-56c5-494c-bcdf-25f5ae5f9d4c/160x90/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Taylor Hinds intro chat 9x16"
+                        },
+                        "categoryTag": {
+                          "value": "taylor hinds,introduction"
+                        },
+                        "duration": {
+                          "value": "36267"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:35 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:35 PM"
+                        },
+                        "shortDescription": {
+                          "value": ""
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/59147aea-ab2c-408b-b8d4-c8aaf5aee9f1/d11579b3-7db1-452e-aec5-b690350c287d/1280x720/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "England%20Women%27s%20Senior%20Team"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Free"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Generic"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "987AE2F104514B4883D5260FBCA1407F",
+                        "videoId": {
+                          "value": "6385019287112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/160x90/6s720ms/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Old vs young groups 4x5"
+                        },
+                        "categoryTag": {
+                          "value": "Men's Senior"
+                        },
+                        "duration": {
+                          "value": "13440"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": ""
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/1280x720/6s720ms/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Three%20Lions"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "F51D719820D84A08AC9F8277F6B1D3A4",
+                        "videoId": {
+                          "value": "6385019668112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/ba61e79f-cc41-4bf1-a790-1ec068d1c468/160x90/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Day 1 wrap with text 1x1"
+                        },
+                        "categoryTag": {
+                          "value": "lucy bronze,training highlights"
+                        },
+                        "duration": {
+                          "value": "42517"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:35 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:35 PM"
+                        },
+                        "shortDescription": {
+                          "value": "Day 1 wrap with text 1x1 Short Description"
+                        },
+                        "longDescription": {
+                          "value": "Day 1 wrap with text 1x1 Long Description"
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Lionesses"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "C36789411E66463ABEAF67178F8F7CAE",
+                        "videoId": {
+                          "value": "6385020429112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/2455a3dc-453a-4c96-8371-d64655794027/160x90/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "Esme and Lucy picking tunes 1x1"
+                        },
+                        "categoryTag": {
+                          "value": "women's senior,esme morgan,lucy bronze"
+                        },
+                        "duration": {
+                          "value": "22144"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/12/2025 9:47:34 PM"
+                        },
+                        "shortDescription": {
+                          "value": "Esme and Lucy picking tunes"
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/3236ff84-b11e-4daa-9d20-4814a306ae98/1280x720/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "team",
+                              "value": "Lionesses"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Highlights"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "videoListSecond": {
+                    "targetItems": [
+                      {
+                        "id": "B58FB7FB235941958BAA597121E37B83",
+                        "videoId": {
+                          "value": "6385219399116"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/4084fb81-9054-46a4-ae0f-33bfb23dc21e/4ae14ae8-bd22-4fa2-b515-508be6e55019/160x90/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "England vs Usa"
+                        },
+                        "categoryTag": {
+                          "value": ""
+                        },
+                        "duration": {
+                          "value": "-1"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/17/2025 8:00:59 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/17/2025 8:00:59 PM"
+                        },
+                        "shortDescription": {
+                          "value": ""
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Latest%20moments"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "team",
+                              "value": "Three%20Lions"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "relatedVideosSecond": {
+                    "targetItems": [
+                      {
+                        "id": "50BA7129E7A14AD5B3E7A79CA6C2667F",
+                        "videoId": {
+                          "value": "6385217243111"
+                        },
+                        "thumbnail": {
+                          "value": ""
+                        },
+                        "title": {
+                          "value": "second FA Event"
+                        },
+                        "categoryTag": {
+                          "value": "england women's senior vs australia"
+                        },
+                        "duration": {
+                          "value": "-1"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "shortDescription": {
+                          "value": "second FA Event"
+                        },
+                        "longDescription": {
+                          "value": "second FA Event"
+                        },
+                        "videoStillURL": {
+                          "value": ""
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Live"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "team",
+                              "value": "Three%20Lions"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "2F99CFD1CA8B45218AAEA6A0DFCA3CEC",
+                        "videoId": {
+                          "value": "6385217243111"
+                        },
+                        "thumbnail": {
+                          "value": ""
+                        },
+                        "title": {
+                          "value": "third FA Event"
+                        },
+                        "categoryTag": {
+                          "value": "england women's senior vs australia"
+                        },
+                        "duration": {
+                          "value": "-1"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "shortDescription": {
+                          "value": "third FA Event"
+                        },
+                        "longDescription": {
+                          "value": "third FA Event"
+                        },
+                        "videoStillURL": {
+                          "value": ""
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Live"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "team",
+                              "value": "Three%20Lions"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "05F428126F4B440CAC026FD858F9944F",
+                        "videoId": {
+                          "value": "6385217243112"
+                        },
+                        "thumbnail": {
+                          "value": ""
+                        },
+                        "title": {
+                          "value": "FA Event"
+                        },
+                        "categoryTag": {
+                          "value": "england women's senior vs australia"
+                        },
+                        "duration": {
+                          "value": "-1"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "shortDescription": {
+                          "value": "Test FA Live Event"
+                        },
+                        "longDescription": {
+                          "value": "Test FA Live Event"
+                        },
+                        "videoStillURL": {
+                          "value": ""
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Featured%20Videos"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "team",
+                              "value": "England%20Women%27s%20Senior%20Team"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "DB22BC4C295A4352BE3976F22462B012",
+                        "videoId": {
+                          "value": "6385217243112"
+                        },
+                        "thumbnail": {
+                          "value": ""
+                        },
+                        "title": {
+                          "value": "Test FA Live Event"
+                        },
+                        "categoryTag": {
+                          "value": "england women's senior vs australia"
+                        },
+                        "duration": {
+                          "value": "-1"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/17/2025 7:48:55 PM"
+                        },
+                        "shortDescription": {
+                          "value": "Test FA Live Event"
+                        },
+                        "longDescription": {
+                          "value": "Test FA Live Event"
+                        },
+                        "videoStillURL": {
+                          "value": ""
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Behind%20the%20scenes"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "team",
+                              "value": "England%20Women%27s%20Senior%20Team"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "6785124C0EE04AE097E995EEEF452B8B",
+                        "videoId": {
+                          "value": "6385219399112"
+                        },
+                        "thumbnail": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/4084fb81-9054-46a4-ae0f-33bfb23dc21e/4ae14ae8-bd22-4fa2-b515-508be6e55019/160x90/match/image.jpg"
+                        },
+                        "title": {
+                          "value": "England vs China"
+                        },
+                        "categoryTag": {
+                          "value": ""
+                        },
+                        "duration": {
+                          "value": "50000"
+                        },
+                        "linkURL": {},
+                        "creationDate": {
+                          "value": "11/17/2025 8:00:59 PM"
+                        },
+                        "publishedDate": {
+                          "value": "11/17/2025 8:00:59 PM"
+                        },
+                        "shortDescription": {
+                          "value": ""
+                        },
+                        "longDescription": {
+                          "value": ""
+                        },
+                        "videoStillURL": {
+                          "value": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+                        },
+                        "customFields": {
+                          "values": [
+                            {
+                              "name": "access_type",
+                              "value": "Gated"
+                            },
+                            {
+                              "name": "category_of_content",
+                              "value": "Live"
+                            },
+                            {
+                              "name": "membership",
+                              "value": "All%20Memberships"
+                            },
+                            {
+                              "name": "team",
+                              "value": "England%20Women%27s%20Senior%20Team"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "playButtonImage": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Video/Play.png?rev=3192c3c4af69444ba44dcda3510b2b1d",
+                    "alt": "PlayButton"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "uid": "34c2d2aa-d52a-4a73-984a-1d770de2c018",
+            "componentName": "CommercialBlock",
+            "dataSource": "{4CE6E19C-BA95-47FB-8955-E6F8F1315643}",
+            "params": {},
+            "fields": {
+              "data": {
+                "componentItem": {
+                  "componentId": "B75952B0B47D442682D986FDD4A2E4E4",
+                  "componentName": {
+                    "value": "CommercialBlock"
+                  }
+                },
+                "item": {
+                  "entityId": "4CE6E19CBA9547FB8955E6F8F1315643",
+                  "heading": {
+                    "value": ""
+                  },
+                  "subText": {
+                    "value": ""
+                  },
+                  "cta": {
+                    "url": "",
+                    "text": "",
+                    "linkType": "internal",
+                    "anchor": ""
+                  },
+                  "image": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/CommercialModule/partnerLogo.png?rev=b978bcd3fa6343ceaf3e9c3754ab1dc5",
+                    "alt": "sponsorLogo"
+                  },
+                  "crest": {
+                    "src": null,
+                    "alt": ""
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

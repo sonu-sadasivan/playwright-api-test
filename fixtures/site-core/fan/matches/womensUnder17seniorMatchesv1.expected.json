@@ -1,0 +1,3506 @@
+{
+  "name": null,
+  "path": "content-11",
+  "elements": [
+    {
+      "uid": "f2de1538-e816-48f4-865f-dc5b4b1c3031",
+      "componentName": "FixtureResultsCard",
+      "dataSource": "{CE20C9BB-7950-41DA-A18A-D92745C8A924}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "30D288F2D7754ACFA44C0886EDC1BC8A",
+            "componentName": {
+              "value": "FixtureResultsCard"
+            }
+          },
+          "datasource": {
+            "entityId": "CE20C9BB795041DAA18AD92745C8A924",
+            "backgroundImg": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Live-Match-Card_Graphic.png?rev=ed9bc101e6e14db7aa09f96b71687665",
+              "alt": "Live Match Card_Graphic"
+            },
+            "fixturesList": {
+              "targetItems": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "460502"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "RUS"
+                              },
+                              "countryName": {
+                                "value": "Russia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/russia.png?rev=ea35604b2db44600a20678dec7052c65",
+                                "alt": "Russia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "460503"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "BEL"
+                              },
+                              "countryName": {
+                                "value": "Belgium"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/belgium.png?rev=bede489c8366464fbbf00b4f6b00236b",
+                                "alt": "Belgium"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "460504"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "POL"
+                              },
+                              "countryName": {
+                                "value": "Poland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/poland.png?rev=160fbb9337bb4ea1be47d7a3e505cb0f",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "460501"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "HRV"
+                              },
+                              "countryName": {
+                                "value": "Croatia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+                                "alt": "Croatia"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/england/mens-senior-team/fixtures-results",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "460499"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FRA"
+                              },
+                              "countryName": {
+                                "value": "France"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/france.png?rev=44c4ad6ef46f44b4becc8431ec9559ae",
+                                "alt": "France"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Stadion Miejski Niepołomice"
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "460500"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "POL"
+                              },
+                              "countryName": {
+                                "value": "Poland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/poland.png?rev=160fbb9337bb4ea1be47d7a3e505cb0f",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Mar/27/poland-0-1-england-wu17s-euro-qualifier-report-20222703",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "464048"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "BEL"
+                              },
+                              "countryName": {
+                                "value": "Belgium"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/belgium.png?rev=bede489c8366464fbbf00b4f6b00236b",
+                                "alt": "Belgium"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Round Two"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2023/Mar/15/england-womens-under-17s-belgium-match-report-20230315",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464047"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "HRV"
+                              },
+                              "countryName": {
+                                "value": "Croatia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+                                "alt": "Croatia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Round Two"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2023/Mar/12/england-wu17s-croatia-match-report-20231203",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "462634"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "DEN"
+                              },
+                              "countryName": {
+                                "value": "Denmark"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/denmark.png?rev=a34a691f60954230b8e29265e8566ace",
+                                "alt": "Denmark"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Oct/13/england-wu17s-denmark-euro-qualifier-report-20221310",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "462633"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "EST"
+                              },
+                              "countryName": {
+                                "value": "Estonia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/estonia.png?rev=cd82ecfb03bd4524ad15a82a251c87dc",
+                                "alt": "Estonia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Oct/10/england-wu17s-estonia-euro-qualifier-match-report-20221010",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464070"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "POL"
+                              },
+                              "countryName": {
+                                "value": "Poland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/poland.png?rev=160fbb9337bb4ea1be47d7a3e505cb0f",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group B"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Apr/13/england-womens-under-17s-euro-draw-20230413",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2023/May/14/england-wu17s-poland-euro-report-20231405",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464072"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FRA"
+                              },
+                              "countryName": {
+                                "value": "France"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/france.png?rev=44c4ad6ef46f44b4becc8431ec9559ae",
+                                "alt": "France"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group B"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Apr/13/england-womens-under-17s-euro-draw-20230413",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464049"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NOR"
+                              },
+                              "countryName": {
+                                "value": "Norway"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/norway-crest.png?rev=3946d9498bb84991b96b11c449abdf4b",
+                                "alt": "Norway"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Round Two"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2023/Mar/18/england-wu17s-norway-uefa-euro-qualifier-match-report-20231803",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464083"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Semi-Final"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Apr/13/england-womens-under-17s-euro-draw-20230413",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464071"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SWE"
+                              },
+                              "countryName": {
+                                "value": "Sweden"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/sweden.png?rev=271b0c17141645b7b6354e0c0319a533",
+                                "alt": "Sweden"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group B"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Apr/13/england-womens-under-17s-euro-draw-20230413",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "462632"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "UKR"
+                              },
+                              "countryName": {
+                                "value": "Ukraine"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/ukraine-crest.png?rev=8e1684d10440491ab551315341d734e4",
+                                "alt": "Ukraine"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Oct/07/england-wu17s-ukraine-euro-qualifier-match-report-20220710",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "465981"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "BEL"
+                              },
+                              "countryName": {
+                                "value": "Belgium"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/belgium.png?rev=bede489c8366464fbbf00b4f6b00236b",
+                                "alt": "Belgium"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "League A - Group A6"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "465974"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "GER"
+                              },
+                              "countryName": {
+                                "value": "Germany"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/germany.png?rev=f67a73495c404f549b2e080a210ea789",
+                                "alt": "Germany"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "465975"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "GER"
+                              },
+                              "countryName": {
+                                "value": "Germany"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/germany.png?rev=f67a73495c404f549b2e080a210ea789",
+                                "alt": "Germany"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467448"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "GRC"
+                              },
+                              "countryName": {
+                                "value": "Greece"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/greece.png?rev=9a07dbe6f46f40f6852cfa9d697aaa4f",
+                                "alt": "Greece"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Round - Group A6"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2024/Mar/08/england-womens-under-17s-squad-named-for-euro-qualifiers-in-serbia-20240803",
+                            "text": "See the squad",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2024/Mar/13/england-womens-under-17s-greece-match-report-20240313",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467349"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NED"
+                              },
+                              "countryName": {
+                                "value": "Netherlands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Netherlands_national_football_team_logo.png?rev=dcf8e5f5e8d94fb69f76980801a9c6f2",
+                                "alt": "Netherlands"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2024/Jan/26/england-womens-under-17-squad-announcement-20240126",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2024/Feb/03/england-womens-under-17s-3-1-netherlands-report-pinatar-20240302",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "465979"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NIR"
+                              },
+                              "countryName": {
+                                "value": "Northern Ireland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/northern-ireland-crest.png?rev=a2d0143612374789a84319b1691f3cee",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "League A - Group A6"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467476"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NOR"
+                              },
+                              "countryName": {
+                                "value": "Norway"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/norway-crest.png?rev=3946d9498bb84991b96b11c449abdf4b",
+                                "alt": "Norway"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group A"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467495"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "POL"
+                              },
+                              "countryName": {
+                                "value": "Poland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/poland.png?rev=160fbb9337bb4ea1be47d7a3e505cb0f",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Semi-Final"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467447"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SRB"
+                              },
+                              "countryName": {
+                                "value": "Serbia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/serbia-new.png?rev=ab4bfd33ab9a440a89fc239b296ecf70",
+                                "alt": "Serbia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Round - Group A6"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2024/Mar/10/england-womens-under-17s-serbia-match-report-20240310",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467478"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FRA"
+                              },
+                              "countryName": {
+                                "value": "France"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/france.png?rev=44c4ad6ef46f44b4becc8431ec9559ae",
+                                "alt": "France"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group A"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "465980"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "HUN"
+                              },
+                              "countryName": {
+                                "value": "Hungary"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/hungary.png?rev=78be28940639454babb355b9391f723a",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "League A - Group A6"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467449"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ITA"
+                              },
+                              "countryName": {
+                                "value": "Italy"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/italy.png?rev=0272a2eb3bf74310a49582bd690898bc",
+                                "alt": "Italy"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Round - Group A6"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2024/Mar/08/england-womens-under-17s-squad-named-for-euro-qualifiers-in-serbia-20240803",
+                            "text": "See the squad",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2024/Mar/16/england-womens-under-17s-italy-match-report-20241603",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467350"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "PHI"
+                              },
+                              "countryName": {
+                                "value": "Phillipines"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/phillipines.png?rev=a61511d07c044bd6a32a17cc2bf829cf",
+                                "alt": "Phillipines"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MIMA Cup 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Semi-final"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2024/Jan/26/england-womens-under-17-squad-announcement-20240126",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2024/Feb/05/england-womens-under-17s-philippines-report-20240205",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467421"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SCO"
+                              },
+                              "countryName": {
+                                "value": "Scotland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/scotland_b.png?rev=91af638de4ee4054a52b9d9592f01b14",
+                                "alt": "Scotland"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MIMA Cup 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Final"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2024/Jan/26/england-womens-under-17-squad-announcement-20240126",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467496"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "The Final"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467477"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SWE"
+                              },
+                              "countryName": {
+                                "value": "Sweden"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/sweden.png?rev=271b0c17141645b7b6354e0c0319a533",
+                                "alt": "Sweden"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group A"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "471358"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "CAN"
+                              },
+                              "countryName": {
+                                "value": "Canada"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/canada.png?rev=321070f763be4b398d2fcfc432a15740",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Women's U17 International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471359"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "CZE"
+                              },
+                              "countryName": {
+                                "value": "Czechia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/czech-republic-crest.jpg?rev=9d67d68907d64bb781e3dd5883075259",
+                                "alt": "Czechia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Women's U17 International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "469985"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "CZE"
+                              },
+                              "countryName": {
+                                "value": "Czechia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/czech-republic-crest.jpg?rev=9d67d68907d64bb781e3dd5883075259",
+                                "alt": "Czechia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's European U17 Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "League A, Group A3"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "469984"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FO"
+                              },
+                              "countryName": {
+                                "value": "Faroe Islands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/faroe-islands.png?rev=b6c0a613adf34b4f931ba1f41a1a7b52",
+                                "alt": "Faroe Islands"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's European U17 Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "League A, Group A3"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467500"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "DPK"
+                              },
+                              "countryName": {
+                                "value": "Korea DPR"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Korea-DPR.png?rev=f39d03c15cd74ed9be023cd262614223",
+                                "alt": "DPR Korea"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "FIFA Women's U17 World Cup"
+                          },
+                          "seriesGroup": {
+                            "value": "Group C"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/dominican-republic-2024/tickets",
+                            "text": "GET TICKETS",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467499"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "MEX"
+                              },
+                              "countryName": {
+                                "value": "Mexico"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Mexico1.jpg?rev=09eaa0d088144da1850ea82f72d2a7f2",
+                                "alt": "Mexico"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "FIFA Women's U17 World Cup"
+                          },
+                          "seriesGroup": {
+                            "value": "Group C"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/dominican-republic-2024/tickets",
+                            "text": "GET TICKETS",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471351"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NED"
+                              },
+                              "countryName": {
+                                "value": "Netherlands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Netherlands_national_football_team_logo.png?rev=dcf8e5f5e8d94fb69f76980801a9c6f2",
+                                "alt": "Netherlands"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's European U17 Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Round Two - Group A5"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471350"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SWE"
+                              },
+                              "countryName": {
+                                "value": "Sweden"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/sweden.png?rev=271b0c17141645b7b6354e0c0319a533",
+                                "alt": "Sweden"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's European U17 Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Round Two - Group A5"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471352"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FIN"
+                              },
+                              "countryName": {
+                                "value": "Finland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/finland.png?rev=e4ee2d237cd740e29a4e2491e1342776",
+                                "alt": "Finland"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's European U17 Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Round Two - Group A5"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "470921"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "JPN"
+                              },
+                              "countryName": {
+                                "value": "Japan"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/japan.jpg?rev=6c6429b7bbb14768a1be8070af6efe82",
+                                "alt": "Japan national team logo"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "FIFA Women's U17 World Cup"
+                          },
+                          "seriesGroup": {
+                            "value": "Quarter-final"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/dominican-republic-2024/tickets",
+                            "text": "GET TICKETS",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467498"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "KEN"
+                              },
+                              "countryName": {
+                                "value": "Kenya"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/kenya.png?rev=5d2cc8e8937e4d4cbca6aaa4aa991a75",
+                                "alt": "Kenya"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "FIFA Women's U17 World Cup"
+                          },
+                          "seriesGroup": {
+                            "value": "Group C"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/dominican-republic-2024/tickets",
+                            "text": "GET TICKETS",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471357"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "MEX"
+                              },
+                              "countryName": {
+                                "value": "Mexico"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Mexico1.jpg?rev=09eaa0d088144da1850ea82f72d2a7f2",
+                                "alt": "Mexico"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Women's U17 International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "469986"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NED"
+                              },
+                              "countryName": {
+                                "value": "Netherlands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Netherlands_national_football_team_logo.png?rev=dcf8e5f5e8d94fb69f76980801a9c6f2",
+                                "alt": "Netherlands"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's European U17 Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "League A, Group A3"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "470922"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "FIFA Women's U17 World Cup"
+                          },
+                          "seriesGroup": {
+                            "value": "Semi-final"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/dominican-republic-2024/tickets",
+                            "text": "GET TICKETS",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "469982"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Women's U17 International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "469983"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Women's U17 International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "470983"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "USA"
+                              },
+                              "countryName": {
+                                "value": "United States"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/USA-Women.png?rev=491c89831bdb474bb7d54912d7b2b7d4",
+                                "alt": "USA Women"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "FIFA Women's U17 World Cup"
+                          },
+                          "seriesGroup": {
+                            "value": "Third-place game"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/dominican-republic-2024/tickets",
+                            "text": "GET TICKETS",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "473782"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SCO"
+                              },
+                              "countryName": {
+                                "value": "Scotland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/scotland_b.png?rev=91af638de4ee4054a52b9d9592f01b14",
+                                "alt": "Scotland"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO 2026"
+                          },
+                          "seriesGroup": {
+                            "value": "League A, Group 4"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473784"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "MON"
+                              },
+                              "countryName": {
+                                "value": "Montenegro"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/montenegro-crest.png?rev=5410b11fa47748a1818af9ab99bb863c",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO 2026"
+                          },
+                          "seriesGroup": {
+                            "value": "League A, Group 4"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473783"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "POL"
+                              },
+                              "countryName": {
+                                "value": "Poland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/poland.png?rev=160fbb9337bb4ea1be47d7a3e505cb0f",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA Women's U17 EURO 2026"
+                          },
+                          "seriesGroup": {
+                            "value": "League A, Group 4"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473432"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": "WU17s International"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

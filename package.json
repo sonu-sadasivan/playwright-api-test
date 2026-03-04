@@ -1,0 +1,22 @@
+{
+  "name": "playwright-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "apitest": "npx playwright test",
+    "apitest:lastfailed": "npx playwright test --last-failed",
+    "clean": "rmdir /s /q node_modules"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.7.0",
+    "dotenv": "16.4.5",
+    "jsonpath": "^1.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": null,
+  "path": "main",
+  "elements": [
+    {
+      "uid": "46baa09e-02b9-448e-92cc-9b20932d05b7",
+      "componentName": "Welcome",
+      "dataSource": "{84DDB9A8-AF19-4A8D-A8A5-D676984C4238}",
+      "params": {},
+      "fields": {
+        "heading": {
+          "value": "WELCOME"
+        },
+        "subHeading": {
+          "value": "Get closer to the action than ever, with exclusive content, live match updates and more."
+        },
+        "logo": {
+          "value": {
+            "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Logo/FAIcon.png?iar=0&rev=62aa726409264093b47676605205f5b8&hash=AF7CAABB7F947A77AF18F36B3AB31F5D",
+            "alt": "Logo"
+          }
+        },
+        "cta1": {
+          "value": {
+            "href": "",
+            "text": "Get started",
+            "url": "",
+            "linktype": "internal",
+            "anchor": "getStarted"
+          }
+        },
+        "cta2": {
+          "value": {
+            "href": "",
+            "text": "Sign in",
+            "url": "",
+            "linktype": "internal",
+            "anchor": "signIn"
+          }
+        },
+        "backgroundImg": {
+          "value": {
+            "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/Welcome/backgroundWelcome.png?iar=0&rev=7a55997f63ca46009f2fe946472bb4b7&hash=39FD2635C01BA41FAF8BF94014F7F020",
+            "alt": "WelcomeBackground"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "eng-three-lions",
+    "name": "Three Lions",
+    "description": "Adult Men's national team",
+    "logo": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/threelionsicon.png?rev=3cabf8e71f834ea49d885bbcbdc22afd",
+      "alt": "Three Lions"
+    },
+    "backgroundImage": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+      "alt": "JoinTeamThreeLions"
+    }
+  },
+  {
+    "id": "eng-lionesses",
+    "name": "Lionesses",
+    "description": "Adult Women's national team",
+    "logo": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/lionessesicon.png?rev=713728b38a424b66bebc3bc7d2395f5d",
+      "alt": "Lionesses"
+    },
+    "backgroundImage": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+      "alt": "JoinTeamLionesses"
+    }
+  },
+  {
+    "id": "eng-young-lions",
+    "name": "Young Lions",
+    "description": "Youth national teams",
+    "logo": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/younglionsicon.png?rev=67d9deb8d0164d30a061f8083e116629",
+      "alt": "Young Lions"
+    },
+    "backgroundImage": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+      "alt": "JoinTeamYoungLions"
+    }
+  },
+  {
+    "id": "eng-para-lions",
+    "name": "Para Lions",
+    "description": "Disability national teams",
+    "logo": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/paralionsicon.png?rev=57a745f0337047f2bed5d9e6e47347f2",
+      "alt": "Para Lions"
+    },
+    "backgroundImage": {
+      "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+      "alt": "JoinTeamParaLions"
+    }
+  }
+]

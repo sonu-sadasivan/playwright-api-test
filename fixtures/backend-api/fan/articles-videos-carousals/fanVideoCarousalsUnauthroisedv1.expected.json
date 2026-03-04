@@ -1,0 +1,150 @@
+{
+  "type": "videos_carousel",
+  "title": "Top Videos",
+  "pagination": {
+    "dataSource": "/api/v1/videos",
+    "preLoadedCount": 0,
+    "totalCount": 5,
+    "hasMore": false
+  },
+  "items": [
+    {
+      "type": "video",
+      "thumbnail": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/ba61e79f-cc41-4bf1-a790-1ec068d1c468/160x90/match/image.jpg",
+      "title": "Day 1 wrap with text 1x1",
+      "categoryTag": [
+        "lucy bronze",
+        "training highlights"
+      ],
+      "categoryOfContent": [
+        "Highlights"
+      ],
+      "duration": "00:42",
+      "creationDate": "2025-11-12T21:47:35Z",
+      "publishedDate": "2025-11-12T21:47:35Z",
+      "shortDescription": "Day 1 wrap with text 1x1 Short Description",
+      "longDescription": "Day 1 wrap with text 1x1 Long Description",
+      "videoStillImage": {
+        "src": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/38d0d9dd-d3ee-4522-bfe0-b68204ce08f0/5ec2c6fa-273c-4da8-a7d0-5df7941bd2a0/1280x720/match/image.jpg"
+      },
+      "access": {
+        "membership": "All Memberships",
+        "requiresSignin": "",
+        "accessType": "Gated"
+      },
+      "team": "Lionesses",
+      "isLive": false,
+      "id": "6385019668112"
+    },
+    {
+      "type": "video",
+      "thumbnail": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/160x90/6s272ms/match/image.jpg",
+      "title": "Eng vs Aus pitchside Lucy Bronze goal 1x1 TFA",
+      "categoryTag": [
+        "women's senior"
+      ],
+      "categoryOfContent": [
+        "Highlights"
+      ],
+      "duration": "00:12",
+      "creationDate": "2025-11-12T21:47:34Z",
+      "publishedDate": "2025-11-12T21:47:34Z",
+      "shortDescription": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Short Description TFA",
+      "longDescription": "ENG VS AUS PITCHSIDE LUCY BRONZE GOAL Long Description ",
+      "videoStillImage": {
+        "src": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/f7d5ea90-c947-425b-ab95-fdeca5eef66b/main/1280x720/6s272ms/match/image.jpg"
+      },
+      "access": {
+        "membership": "All Memberships",
+        "requiresSignin": "",
+        "accessType": "Gated"
+      },
+      "team": "Lionesses",
+      "isLive": false,
+      "id": "6385019961112"
+    },
+    {
+      "type": "video",
+      "thumbnail": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/2455a3dc-453a-4c96-8371-d64655794027/160x90/match/image.jpg",
+      "title": "Esme and Lucy picking tunes 1x1  TheFootballAssociation",
+      "categoryTag": [
+        "women's senior",
+        "esme morgan",
+        "lucy bronze"
+      ],
+      "categoryOfContent": [
+        "Highlights"
+      ],
+      "duration": "00:22",
+      "creationDate": "2025-11-12T21:47:34Z",
+      "publishedDate": "2025-11-12T21:47:34Z",
+      "shortDescription": "Esme and Lucy picking tunes The FootballAssociation",
+      "longDescription": "",
+      "videoStillImage": {
+        "src": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/6416085694001/fbb8d5c4-4077-4220-8f1f-58e01e2e1720/3236ff84-b11e-4daa-9d20-4814a306ae98/1280x720/match/image.jpg"
+      },
+      "access": {
+        "membership": "All Memberships",
+        "requiresSignin": "",
+        "accessType": "Gated"
+      },
+      "team": "Lionesses",
+      "isLive": false,
+      "id": "6385020429112"
+    },
+    {
+      "type": "video",
+      "thumbnail": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/160x90/30s/match/image.jpg",
+      "title": "Match vs Aus slow mo wrapup 16x9",
+      "categoryTag": [
+        "women's senior"
+      ],
+      "categoryOfContent": [
+        "Highlights"
+      ],
+      "duration": "01:00",
+      "creationDate": "2025-11-12T21:47:34Z",
+      "publishedDate": "2025-11-12T21:47:34Z",
+      "shortDescription": "",
+      "longDescription": "",
+      "videoStillImage": {
+        "src": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/2cd99ebc-432c-40af-92b1-63b22d7621fe/main/1280x720/30s/match/image.jpg"
+      },
+      "access": {
+        "membership": "All Memberships",
+        "requiresSignin": "",
+        "accessType": "Gated"
+      },
+      "team": "England Women's Senior Team",
+      "isLive": false,
+      "id": "6385018272112"
+    },
+    {
+      "type": "video",
+      "thumbnail": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/160x90/6s720ms/match/image.jpg",
+      "title": "Old vs young groups 4x5",
+      "categoryTag": [
+        "Men's Senior"
+      ],
+      "categoryOfContent": [
+        "Highlights"
+      ],
+      "duration": "00:13",
+      "creationDate": "2025-11-12T21:47:34Z",
+      "publishedDate": "2025-11-12T21:47:34Z",
+      "shortDescription": "",
+      "longDescription": "",
+      "videoStillImage": {
+        "src": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6416085694001/4774b58a-7584-4f50-9c40-dfc256d286c1/main/1280x720/6s720ms/match/image.jpg"
+      },
+      "access": {
+        "membership": "All Memberships",
+        "requiresSignin": "",
+        "accessType": "Gated"
+      },
+      "team": "Three Lions",
+      "isLive": false,
+      "id": "6385019287112"
+    }
+  ]
+}

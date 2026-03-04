@@ -1,0 +1,236 @@
+{
+  "name": null,
+  "path": "content-10",
+  "elements": [
+    {
+      "uid": "fe2a8e42-2257-478e-aec8-4c2f01cd9e60",
+      "componentName": "FixtureResultsCard",
+      "dataSource": "{B1B9339C-C9B6-49A4-8D7C-D82528E1D64B}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "30D288F2D7754ACFA44C0886EDC1BC8A",
+            "componentName": {
+              "value": "FixtureResultsCard"
+            }
+          },
+          "datasource": {
+            "entityId": "B1B9339CC9B649A48D7CD82528E1D64B",
+            "backgroundImg": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Live-Match-Card_Graphic.png?rev=ed9bc101e6e14db7aa09f96b71687665",
+              "alt": "Live Match Card_Graphic"
+            },
+            "fixturesList": {
+              "targetItems": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "470236"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NOR"
+                              },
+                              "countryName": {
+                                "value": "Norway"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/norway-crest.png?rev=3946d9498bb84991b96b11c449abdf4b",
+                                "alt": "Norway"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Algarve Cup"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471449"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Spainwomenscrestsvg.png?rev=0b058d647c1846eda1d5acc60e8f3e03",
+                                "alt": "Spain women's national team "
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "WU19 International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471450"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "USA"
+                              },
+                              "countryName": {
+                                "value": "United States"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/USA-Women.png?rev=491c89831bdb474bb7d54912d7b2b7d4",
+                                "alt": "USA Women"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "WU19 International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

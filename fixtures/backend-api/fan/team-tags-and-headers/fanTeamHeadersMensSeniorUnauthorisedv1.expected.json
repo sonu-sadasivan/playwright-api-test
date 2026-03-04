@@ -1,0 +1,63 @@
+{
+  "crest": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Logo/England.svg?rev=dddd7b62be2a4445aed71c8125b4165d",
+    "alt": "FA Icon"
+  },
+  "backgroundImage": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Threelions_header.png?rev=beb62f2995cd4d44a6546ce96c90fae7",
+    "alt": "Three Lions"
+  },
+  "teamName": "Three Lions",
+  "teamTags": [
+    {
+      "tagId": "ck8m1cn23sukwsurgx5qakttk",
+      "tag": "Men's Senior",
+      "isDefault": false
+    },
+    {
+      "tagId": "7dkxxicrwn77jpdfkwpnlnnyn",
+      "tag": "Al Ettifaq",
+      "isDefault": false
+    },
+    {
+      "tagId": "aekjg4wbxaixtwu4aicmiju92",
+      "tag": "Al Fateh",
+      "isDefault": false
+    },
+    {
+      "tagId": "ebcxfnmnxrxvv6lcjsahgd38j",
+      "tag": "Al Fayha",
+      "isDefault": false
+    },
+    {
+      "tagId": "2kzl64gp8x37bon8tyxojqrr1",
+      "tag": "Al Ittihad",
+      "isDefault": false
+    },
+    {
+      "tagId": "7w4300dn2tnd0eqmbtk531tkx",
+      "tag": "Al Khaleej",
+      "isDefault": false
+    },
+    {
+      "tagId": "3eha2sarrs9ttx6mnxl92wacq",
+      "tag": "Al Kholood",
+      "isDefault": false
+    },
+    {
+      "tagId": "6sh4w5q771qh9l4ekri5hm7tl",
+      "tag": "Al Najma",
+      "isDefault": false
+    },
+    {
+      "tagId": "5y3fer65qp1ysl3atfiq2ftqd",
+      "tag": "Al Okhdood",
+      "isDefault": false
+    },
+    {
+      "tagId": "57jcqe38hakh2hfit2zsogsb",
+      "tag": "Al Nassr",
+      "isDefault": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": null,
+  "path": "content-1",
+  "elements": [
+    {
+      "uid": "489adc79-be5b-4df0-89a0-34f4c0e6ae64",
+      "componentName": "TeamChoice",
+      "dataSource": "{DF357EB3-CCF5-4F51-A064-A954D1995697}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "08C027782AB44D68AED588B57FE15DD5",
+            "componentName": {
+              "value": "TeamChoice"
+            }
+          },
+          "item": {
+            "entityId": "DF357EB3CCF54F51A064A954D1995697",
+            "heading": {
+              "value": "CHOOSE YOUR TEAMS"
+            },
+            "subHeading": {
+              "value": "You can select more than one"
+            },
+            "cta1": {
+              "url": "",
+              "text": "Continue",
+              "linkType": "internal",
+              "anchor": "continue"
+            },
+            "cta2": {
+              "url": "",
+              "text": "Choose later",
+              "linkType": "internal",
+              "anchor": "chooseLater"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

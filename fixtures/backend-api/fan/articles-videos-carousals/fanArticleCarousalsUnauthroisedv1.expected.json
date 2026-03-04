@@ -1,0 +1,99 @@
+{
+  "pagination": {
+    "dataSource": "/api/v1/articles",
+    "preLoadedCount": 0,
+    "totalCount": 4,
+    "hasMore": false
+  },
+  "articles": [
+    {
+      "type": "article",
+      "title": "Report: USA 3-2 England MU19s  tHEfOOTBALLaSSOCIATION",
+      "articleUrl": "https://qa-www.englandfootball.com/articles/2024/Mar/24/england-mens-under-19s-usa-match-report-20242403?sc_device=fanapp",
+      "category": [
+        "Men's U19",
+        "England Youth Teams",
+        "England Teams",
+        "England"
+      ],
+      "tag": [],
+      "readTimeMin": "4 min read",
+      "access": "free",
+      "image": {
+        "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/youth/2024/March/20242403-1440-england-mu19s-usa.jpg?rev=842d6c5e81584313984c339d14132db7",
+        "alt": "England men’s under-19s line-up vs USA"
+      },
+      "sponsors": [],
+      "publishedDate": "2024-03-24T13:30:00Z",
+      "id": "06F66611B49D44D6A9CB486A41D660C9"
+    },
+    {
+      "type": "article",
+      "title": "‘The best day of my life’ – Anthony Gordon and Ezri Konsa reflect on England debuts",
+      "articleUrl": "https://qa-www.englandfootball.com/articles/2024/Mar/23/anthony-gordon-ezri-konsa-reaction-england-brazil-20242303?sc_device=fanapp",
+      "category": [
+        "England Men's Senior Team",
+        "England Teams",
+        "England",
+        "Anthony Gordon"
+      ],
+      "tag": [],
+      "readTimeMin": "3 min read",
+      "access": "free",
+      "image": {
+        "alt": ""
+      },
+      "sponsors": [],
+      "publishedDate": "2024-03-23T22:13:00Z",
+      "id": "A9F7774525AB4F76A4591E7573117871"
+    },
+    {
+      "type": "article",
+      "title": "Gareth Southgate picks out the positives from Brazil defeat",
+      "articleUrl": "https://qa-www.englandfootball.com/articles/2024/Mar/23/gareth-southgate-england-brazil-match-reaction-20242303?sc_device=fanapp",
+      "category": [
+        "England Men's Senior Team",
+        "England Teams",
+        "England"
+      ],
+      "tag": [],
+      "readTimeMin": "2 min read",
+      "access": "free",
+      "image": {
+        "alt": ""
+      },
+      "sponsors": [],
+      "publishedDate": "2024-03-23T21:55:00Z",
+      "id": "56A525EBF03F401CA301FC94C7ADA38A"
+    },
+    {
+      "type": "article",
+      "title": "UEFA Women’s EURO 2025 Qualifiers draw: Everything you need to know",
+      "articleUrl": "https://qa-www.englandfootball.com/articles/2024/Mar/01/uefa-womens-euro-2025-qualifying-draw-preview-20240103?sc_device=fanapp",
+      "category": [
+        "England Women's Senior Team",
+        "England Teams",
+        "England"
+      ],
+      "tag": [],
+      "readTimeMin": "4 min read",
+      "access": "free",
+      "image": {
+        "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Article/england/womens-senior-team/2022/July/20223107-1440-england-trophy-lift.jpg?rev=10cc8b82360d4ab5b392bbba88ccca9e",
+        "alt": "England lift the EURO 2022 trophy at Wembley Stadium"
+      },
+      "sponsors": [
+        {
+          "label": "Presented By",
+          "name": "BT",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Sponsors/bt-100x66.jpg?rev=c58edabdea2f4ffbbb037fff6a8512b2",
+            "alt": ""
+          }
+        }
+      ],
+      "publishedDate": "2024-02-25T16:15:00Z",
+      "id": "E45229B52012468CB8BF207A9E23F9F7"
+    }
+  ]
+}

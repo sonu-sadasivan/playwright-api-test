@@ -1,0 +1,18 @@
+{
+  "crest": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Logo/England.svg?rev=dddd7b62be2a4445aed71c8125b4165d",
+    "alt": "FA Icon"
+  },
+  "backgroundImage": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Lionesses.png?rev=a0b4d642959b48ceb5de70507bf4bf06",
+    "alt": "Lionesses team"
+  },
+  "teamName": "Lionesses",
+  "teamTags": [
+    {
+      "tagId": "b5hjnvaafo5plphdcoeozkw49",
+      "tag": "Women's Senior",
+      "isDefault": false
+    }
+  ]
+}

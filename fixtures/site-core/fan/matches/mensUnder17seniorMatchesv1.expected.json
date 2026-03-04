@@ -1,0 +1,3744 @@
+{
+  "name": null,
+  "path": "content-7",
+  "elements": [
+    {
+      "uid": "d886d66e-675b-4a1d-b7b1-8ad1099c2c5c",
+      "componentName": "FixtureResultsCard",
+      "dataSource": "{A3A0C163-8296-4886-8B84-E846019FD6E4}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "30D288F2D7754ACFA44C0886EDC1BC8A",
+            "componentName": {
+              "value": "FixtureResultsCard"
+            }
+          },
+          "datasource": {
+            "entityId": "A3A0C163829648868B84E846019FD6E4",
+            "backgroundImg": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Live-Match-Card_Graphic.png?rev=ed9bc101e6e14db7aa09f96b71687665",
+              "alt": "Live Match Card_Graphic"
+            },
+            "fixturesList": {
+              "targetItems": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "459701"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ARM"
+                              },
+                              "countryName": {
+                                "value": "Armenia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/armeniacrest.png?rev=d291c89bf170494da6b5963bbad8b29b",
+                                "alt": "Armenia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": ""
+                          },
+                          "homeTeam": {
+                            "targetItem": null
+                          },
+                          "awayTeam": {
+                            "targetItem": null
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/england/mens-senior-team/fixtures-results",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "459702"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "BLR"
+                              },
+                              "countryName": {
+                                "value": "Belarus"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Belarus.jpg?rev=f57fa02e0dc546d584afc528e391df87",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "459703"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SVK"
+                              },
+                              "countryName": {
+                                "value": "Slovakia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/slovakia.png?rev=8fc1a313dfa7423d82d503f51989a208",
+                                "alt": "Slovakia"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": ""
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/england/mens-senior-team/fixtures-results",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "460457"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FRA"
+                              },
+                              "countryName": {
+                                "value": "France"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/france.png?rev=44c4ad6ef46f44b4becc8431ec9559ae",
+                                "alt": "France"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2022/Mar/26/england-mens-under-17s-versus-france-match-report-20220326",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Mar/26/england-mens-under-17s-versus-france-match-report-20220326",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "460459"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "LU"
+                              },
+                              "countryName": {
+                                "value": "Luxembourg"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Luxembourg.png?rev=37f235f5806441a79b5a44645a6477fd",
+                                "alt": "Luxembourg"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "external"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Mar/29/england-mens-under-17-versus-Luxembourg-match-report-20220329",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "464073"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "HRV"
+                              },
+                              "countryName": {
+                                "value": "Croatia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+                                "alt": "Croatia"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group D"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Apr/03/england-mens-under-17s-euro-finals-groups-full-20230403",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463855"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "DEN"
+                              },
+                              "countryName": {
+                                "value": "Denmark"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/denmark.png?rev=a34a691f60954230b8e29265e8566ace",
+                                "alt": "Denmark"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Mar/21/england-mu17s-squad-named-for-uefa-euro-elite-qualifiers-20232103",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2023/Mar/22/england-mu17s-denmark-euro-qualifying-report-20232203",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463303"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "GEO"
+                              },
+                              "countryName": {
+                                "value": "Georgia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Georgia.jpg?rev=7dc145416e634f079b67c1012f16c230",
+                                "alt": "Georgia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2022/Oct/24/england-mu17s-squad-announcement-euro-qualifying-round-20221024#Preview",
+                            "text": "Preview",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Oct/28/england-mens-under-17s-georgia-match-report-20221028",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463302"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "LIT"
+                              },
+                              "countryName": {
+                                "value": "Lithuania"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/lithuania.png?rev=f063ec68ad234d10913f721d95d17a61",
+                                "alt": "Lithuania"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2022/Oct/25/england-mens-under-17s-lithuania-match-report-20221025",
+                            "text": "Preview",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Oct/25/england-mens-under-17s-lithuania-match-report-20221025#Match Report",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464084"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FRA"
+                              },
+                              "countryName": {
+                                "value": "France"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/france.png?rev=44c4ad6ef46f44b4becc8431ec9559ae",
+                                "alt": "France"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "Quarter-final"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463857"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NED"
+                              },
+                              "countryName": {
+                                "value": "Netherlands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Netherlands_national_football_team_logo.png?rev=dcf8e5f5e8d94fb69f76980801a9c6f2",
+                                "alt": "Netherlands"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Mar/21/england-mu17s-squad-named-for-uefa-euro-elite-qualifiers-20232103",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2023/Mar/28/england-mens-under-17s-netherlands-match-report-20230328",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463856"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NIR"
+                              },
+                              "countryName": {
+                                "value": "Northern Ireland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/northern-ireland-crest.png?rev=a2d0143612374789a84319b1691f3cee",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Mar/21/england-mu17s-squad-named-for-uefa-euro-elite-qualifiers-20232103",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2023/Mar/25/england-mens-under-17s-northern-ireland-report-20230325",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464075"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SWI"
+                              },
+                              "countryName": {
+                                "value": "Switzerland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/switzwerland.png?rev=0b163b24d62648e2832e66e4045b7489",
+                                "alt": "Switzerland"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group D"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Apr/03/england-mens-under-17s-euro-finals-groups-full-20230403",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464085"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SWI"
+                              },
+                              "countryName": {
+                                "value": "Switzerland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/switzwerland.png?rev=0b163b24d62648e2832e66e4045b7489",
+                                "alt": "Switzerland"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "FIFA U17 World Cup play-off"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463304"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ISR"
+                              },
+                              "countryName": {
+                                "value": "Israel"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Israelfootballassociationsvg.png?rev=6e236b76b3a54cea87d5f3e5b10c9b37",
+                                "alt": "Israel"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2022/Oct/24/england-mu17s-squad-announcement-euro-qualifying-round-20221024#Preview",
+                            "text": "Preview",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "https://www.thefa.com/",
+                            "text": "BUY TICKET",
+                            "linkType": "external"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2022/Oct/31/england-mens-under-17s-israel-match-report-20221031",
+                            "text": "Match Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "464074"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NED"
+                              },
+                              "countryName": {
+                                "value": "Netherlands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Netherlands_national_football_team_logo.png?rev=dcf8e5f5e8d94fb69f76980801a9c6f2",
+                                "alt": "Netherlands"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2023"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group D"
+                          },
+                          "matchCentreCta": {
+                            "url": "/articles/2023/Apr/03/england-mens-under-17s-euro-finals-groups-full-20230403",
+                            "text": "MATCH PREVIEW",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "463860"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "HRV"
+                              },
+                              "countryName": {
+                                "value": "Croatia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/croatiajpg.png?rev=fe63d77f0fa342b78cb013b3a650ec83",
+                                "alt": "Croatia"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467382"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "HUN"
+                              },
+                              "countryName": {
+                                "value": "Hungary"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/hungary.png?rev=78be28940639454babb355b9391f723a",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2024/Mar/23/england-mens-under-17s-hungary-match-report-20242303c",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "465750"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "MAR"
+                              },
+                              "countryName": {
+                                "value": "Morocco"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/morocco.png?rev=ebbaa8706bf7498594dd32f8976b56ab",
+                                "alt": "Morocco"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Pinatar International Tournament"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467381"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NIR"
+                              },
+                              "countryName": {
+                                "value": "Northern Ireland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/northern-ireland-crest.png?rev=a2d0143612374789a84319b1691f3cee",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "/articles/2024/Mar/20/england-mens-under-17s-northern-ireland-match-report-20242003",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "466307"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NOR"
+                              },
+                              "countryName": {
+                                "value": "Norway"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/norway-crest.png?rev=3946d9498bb84991b96b11c449abdf4b",
+                                "alt": "Norway"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "466308"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NOR"
+                              },
+                              "countryName": {
+                                "value": "Norway"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/norway-crest.png?rev=3946d9498bb84991b96b11c449abdf4b",
+                                "alt": "Norway"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "465749"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "PRT"
+                              },
+                              "countryName": {
+                                "value": "Portugal"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/portugal.png?rev=78f008c523a54e79b29de5ea8569f3d3",
+                                "alt": "portugal"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Pinatar International Tournament"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Report",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467481"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group D"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463858"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FO"
+                              },
+                              "countryName": {
+                                "value": "Faroe Islands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/faroe-islands.png?rev=b6c0a613adf34b4f931ba1f41a1a7b52",
+                                "alt": "Faroe Islands"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467383"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FRA"
+                              },
+                              "countryName": {
+                                "value": "France"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/france.png?rev=44c4ad6ef46f44b4becc8431ec9559ae",
+                                "alt": "France"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Elite Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467479"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "FRA"
+                              },
+                              "countryName": {
+                                "value": "France"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/france.png?rev=44c4ad6ef46f44b4becc8431ec9559ae",
+                                "alt": "France"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group D"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467497"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ITA"
+                              },
+                              "countryName": {
+                                "value": "Italy"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/italy.png?rev=0272a2eb3bf74310a49582bd690898bc",
+                                "alt": "Italy"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Quarter-final"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "463859"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "KOS"
+                              },
+                              "countryName": {
+                                "value": "Kosovo"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/kosovo-crest.png?rev=d304da5aeee24ec5ba312eb31c154621",
+                                "alt": "Kosovo"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "467480"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "PRT"
+                              },
+                              "countryName": {
+                                "value": "Portugal"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/portugal.png?rev=78f008c523a54e79b29de5ea8569f3d3",
+                                "alt": "portugal"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2024"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group D"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Report: England MU17 1-4 Portugal",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "465751"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ESP"
+                              },
+                              "countryName": {
+                                "value": "Spain"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/spain_a.png?rev=ef14967c1aab4dfcb6d0e5756c42373e",
+                                "alt": "Spain"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Pinatar International Tournament"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "Report",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "468605"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "BEL"
+                              },
+                              "countryName": {
+                                "value": "Belgium"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/belgium.png?rev=bede489c8366464fbbf00b4f6b00236b",
+                                "alt": "Belgium"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "468606"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "BEL"
+                              },
+                              "countryName": {
+                                "value": "Belgium"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/belgium.png?rev=bede489c8366464fbbf00b4f6b00236b",
+                                "alt": "Belgium"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471508"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "CZE"
+                              },
+                              "countryName": {
+                                "value": "Czechia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/czech-republic-crest.jpg?rev=9d67d68907d64bb781e3dd5883075259",
+                                "alt": "Czechia"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group B"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471506"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "BEL"
+                              },
+                              "countryName": {
+                                "value": "Belgium"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/belgium.png?rev=bede489c8366464fbbf00b4f6b00236b",
+                                "alt": "Belgium"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group B"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "468603"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ISR"
+                              },
+                              "countryName": {
+                                "value": "Israel"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Israelfootballassociationsvg.png?rev=6e236b76b3a54cea87d5f3e5b10c9b37",
+                                "alt": "Israel"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471344"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ISR"
+                              },
+                              "countryName": {
+                                "value": "Israel"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Israelfootballassociationsvg.png?rev=6e236b76b3a54cea87d5f3e5b10c9b37",
+                                "alt": "Israel"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Qualifying Round - League A, Group 7"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "468609"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "LV"
+                              },
+                              "countryName": {
+                                "value": "Latvia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Latvia.png?rev=d430a7a09a304df2aef7819abc6fceed",
+                                "alt": "Latvia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "468607"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "MAL"
+                              },
+                              "countryName": {
+                                "value": "Malta"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Malta-NEW.png?rev=4a4b0f2d7c5649dc8d7ca64a2697fdc7",
+                                "alt": "Malta"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "468602"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "MEX"
+                              },
+                              "countryName": {
+                                "value": "Mexico"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Mexico1.jpg?rev=09eaa0d088144da1850ea82f72d2a7f2",
+                                "alt": "Mexico"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "Pinatar International Tournament"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471346"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NIR"
+                              },
+                              "countryName": {
+                                "value": "Northern Ireland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/northern-ireland-crest.png?rev=a2d0143612374789a84319b1691f3cee",
+                                "alt": ""
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Qualifying Round - League A, Group 7"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471345"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SLV"
+                              },
+                              "countryName": {
+                                "value": "Slovenia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/slovenia.png?rev=70551e3619864fdca32006fe5de72055",
+                                "alt": "Slovenia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "Second Qualifying Round - League A, Group 7"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "468604"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "GER"
+                              },
+                              "countryName": {
+                                "value": "Germany"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/germany.png?rev=f67a73495c404f549b2e080a210ea789",
+                                "alt": "Germany"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471507"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ITA"
+                              },
+                              "countryName": {
+                                "value": "Italy"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/italy.png?rev=0272a2eb3bf74310a49582bd690898bc",
+                                "alt": "Italy"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "The Finals - Group B"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471355"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NED"
+                              },
+                              "countryName": {
+                                "value": "Netherlands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Netherlands_national_football_team_logo.png?rev=dcf8e5f5e8d94fb69f76980801a9c6f2",
+                                "alt": "Netherlands"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "471356"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "NED"
+                              },
+                              "countryName": {
+                                "value": "Netherlands"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Netherlands_national_football_team_logo.png?rev=dcf8e5f5e8d94fb69f76980801a9c6f2",
+                                "alt": "Netherlands"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "International Match"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "468608"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SWE"
+                              },
+                              "countryName": {
+                                "value": "Sweden"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/sweden.png?rev=271b0c17141645b7b6354e0c0319a533",
+                                "alt": "Sweden"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO Championship 2025"
+                          },
+                          "seriesGroup": {
+                            "value": "Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "optaMatchId": {
+                            "value": "474354"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "AUS"
+                              },
+                              "countryName": {
+                                "value": "Australia"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/australia.png?rev=fd5553de54e9418686ad133d2c40735e",
+                                "alt": "Australia"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MU17s International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "474353"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "CIV"
+                              },
+                              "countryName": {
+                                "value": "Cote D'Ivoire"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/CIV.png?rev=f17e9dc90f6a42c1b159e4fce69a12ef",
+                                "alt": "Cote D'Ivoire football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MU17s International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473082"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "LIT"
+                              },
+                              "countryName": {
+                                "value": "Lithuania"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/lithuania.png?rev=f063ec68ad234d10913f721d95d17a61",
+                                "alt": "Lithuania"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO 2026"
+                          },
+                          "seriesGroup": {
+                            "value": "First Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473081"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SCO"
+                              },
+                              "countryName": {
+                                "value": "Scotland"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/scotland_b.png?rev=91af638de4ee4054a52b9d9592f01b14",
+                                "alt": "Scotland"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO 2026"
+                          },
+                          "seriesGroup": {
+                            "value": "First Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "474352"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "USA"
+                              },
+                              "countryName": {
+                                "value": "United States"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/usa-logo.jpg?rev=7b7adb304b914037a05deabd8c3c83e0",
+                                "alt": "USA national football team logo"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MU17s International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473078"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "VE"
+                              },
+                              "countryName": {
+                                "value": "Venezuela"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Venezuela-2.png?rev=b01b112584f047b6bc32a7f22060847a",
+                                "alt": "Venezuela"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MU17s International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473080"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "GER"
+                              },
+                              "countryName": {
+                                "value": "Germany"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/new-crests/germany.png?rev=f67a73495c404f549b2e080a210ea789",
+                                "alt": "Germany"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MU17s International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473079"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ISR"
+                              },
+                              "countryName": {
+                                "value": "Israel"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Israelfootballassociationsvg.png?rev=6e236b76b3a54cea87d5f3e5b10c9b37",
+                                "alt": "Israel"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "MU17s International"
+                          },
+                          "seriesGroup": {
+                            "value": ""
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        },
+                        {
+                          "optaMatchId": {
+                            "value": "473083"
+                          },
+                          "homeTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "SWE"
+                              },
+                              "countryName": {
+                                "value": "Sweden"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/sweden.png?rev=271b0c17141645b7b6354e0c0319a533",
+                                "alt": "Sweden"
+                              }
+                            }
+                          },
+                          "awayTeam": {
+                            "targetItem": {
+                              "countryCode": {
+                                "value": "ENG"
+                              },
+                              "countryName": {
+                                "value": "England"
+                              },
+                              "crest": {
+                                "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglLatest.png?rev=798c20c76bb04c78ad9375998314ed24",
+                                "alt": "England national football team crest"
+                              }
+                            }
+                          },
+                          "timeZoneLabel": {
+                            "value": "BST"
+                          },
+                          "kickOffDateTime": {
+                            "value": ""
+                          },
+                          "competition": {
+                            "value": "UEFA U17 EURO 2026"
+                          },
+                          "seriesGroup": {
+                            "value": "First Qualifying Round"
+                          },
+                          "matchCentreCta": {
+                            "url": "",
+                            "text": "SEE THE SQUAD",
+                            "linkType": "internal"
+                          },
+                          "ticketCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "highlightCta": {
+                            "url": "",
+                            "text": "",
+                            "linkType": "internal"
+                          },
+                          "matchReportCta": {
+                            "url": "",
+                            "text": "MATCH REPORT",
+                            "linkType": "internal"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

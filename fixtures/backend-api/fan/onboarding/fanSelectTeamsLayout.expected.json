@@ -1,0 +1,16 @@
+{
+  "heading": "CHOOSE YOUR TEAMS",
+  "subHeading": "You can select more than one",
+  "cta1": {
+    "actionType": "internal",
+    "action": "continue",
+    "text": "Continue",
+    "url": ""
+  },
+  "cta2": {
+    "actionType": "internal",
+    "action": "chooseLater",
+    "text": "Choose later",
+    "url": ""
+  }
+}

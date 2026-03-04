@@ -1,0 +1,39 @@
+{
+  "name": null,
+  "path": "content-2",
+  "elements": [
+    {
+      "uid": "c14a8903-c79c-49d7-8397-fe839dbc9251",
+      "componentName": "ProfileDetails",
+      "dataSource": "{8229A638-6D9B-47B7-94D5-292F2C547C5C}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "F0FC83730E7D4E33A556B4C30580E1C3",
+            "componentName": {
+              "value": "ProfileDetails"
+            }
+          },
+          "datasource": {
+            "entityId": "8229A6386D9B47B794D5292F2C547C5C",
+            "profileIcon": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Logo/England.svg?rev=dddd7b62be2a4445aed71c8125b4165d",
+              "alt": "FA Icon"
+            },
+            "title": {
+              "value": "Izak Kallumpram"
+            },
+            "subText": {
+              "value": ""
+            },
+            "backgroundImg": {
+              "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Profile-Backgrounds.png?rev=38c941e4f15b46a4a1d501231dbb496c",
+              "alt": "Profile Backgrounds"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

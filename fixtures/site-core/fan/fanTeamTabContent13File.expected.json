@@ -1,0 +1,44 @@
+{
+  "name": null,
+  "path": "content-13",
+  "elements": [
+    {
+      "uid": "d0385e86-f254-4531-bc04-b614659c51b9",
+      "componentName": "Tabs",
+      "dataSource": "{A1882F6A-434E-4669-98BD-2FB933A407B3}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "D45530E2A058472FB8738111DE90F3BA",
+            "componentName": {
+              "value": "Tabs"
+            }
+          },
+          "datasource": {
+            "entityId": "A1882F6A434E466998BD2FB933A407B3",
+            "tabList": {
+              "targetItems": [
+                {
+                  "tabTitle": {
+                    "value": "Fixtures"
+                  }
+                },
+                {
+                  "tabTitle": {
+                    "value": "Results"
+                  }
+                },
+                {
+                  "tabTitle": {
+                    "value": "Standings"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

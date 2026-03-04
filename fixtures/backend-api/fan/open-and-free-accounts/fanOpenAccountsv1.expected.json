@@ -1,0 +1,12 @@
+{
+  "title": "JOIN THE TEAM",
+  "subText": "Create an account to unlock exclusive content and more, giving you unrivalled access to the England teams",
+  "profileIcon": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Logo/Person.svg?rev=51e18cb37df348198462c9c46478c6b1",
+    "alt": "Person"
+  },
+  "backgroundImg": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Profile-Backgrounds.png?rev=38c941e4f15b46a4a1d501231dbb496c",
+    "alt": "Profile Backgrounds"
+  }
+}

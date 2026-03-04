@@ -1,0 +1,63 @@
+{
+  "nationalityId": 0,
+  "individualProfileAddress": [
+    {
+      "fanCode": 0,
+      "individualProfileId": 12280528,
+      "isActive": true,
+      "isPreferred": true,
+      "profileAddressId": 12089576,
+      "postCode": "dfasfafadf2"
+    }
+  ],
+  "individualProfileEmail": [
+    {
+      "individualProfileId": 12280528,
+      "emailType": "EMAILHOME",
+      "isConfirmed": true,
+      "isPreferred": true,
+      "isActive": true,
+      "profileEmailId": 9633734,
+      "emailAddress": "xyzag@mailto.plus"
+    }
+  ],
+  "individualProfilePhone": [
+    {
+      "fanCode": 0,
+      "individualProfileId": 12280528,
+      "phoneType": "MOBI",
+      "isPreferred": true,
+      "isActive": true,
+      "profilePhoneId": 10800295,
+      "phoneNumber": ""
+    }
+  ],
+  "individualProfilePhoto": [],
+  "individualMembership": [],
+  "availableMemberships": [
+    {
+      "membershipTypeId": 5,
+      "membershipName": "FA Player",
+      "membershipUrl": "https://faplayer.thefa.com/home/womens-super-league",
+      "membershipSignUpUrl": "https://account.thefa.com/accounts/signup?source=ott&returnUrl=https://faplayer.thefa.com/home/womens-super-league",
+      "membershipLogoPath": "https://zpffwebmedia.blob.core.windows.net/images/memberships/faplayer-logo.svg",
+      "isActive": true
+    },
+    {
+      "membershipTypeId": 9,
+      "membershipName": "2024 - 2026 Road to America",
+      "membershipUrl": "https://www.englandfootball.com/england/mens-senior-team/England-Supporters-Travel-Club",
+      "membershipSignUpUrl": "https://www.englandfootball.com/england/mens-senior-team/England-Supporters-Travel-Club/membership-registration",
+      "membershipLogoPath": "https://zpffwebmedia.blob.core.windows.net/images/memberships/estc-logo.svg",
+      "isActive": true
+    }
+  ],
+  "disability": [],
+  "individualProfileId": 12280528,
+  "fan": 78118696,
+  "firstName": "William",
+  "lastName": "Daniel",
+  "dateOfBirth": "2006-01-07T11:15:43.503",
+  "isActive": true,
+  "genderId": 0
+}

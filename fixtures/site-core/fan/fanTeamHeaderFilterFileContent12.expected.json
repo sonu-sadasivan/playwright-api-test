@@ -1,0 +1,201 @@
+{
+  "name": null,
+  "path": "content-12",
+  "elements": [
+    {
+      "uid": "32e3bdc3-23cc-46fe-968b-b4ba5f0b2090",
+      "componentName": "TeamFilter",
+      "dataSource": "{7C829F32-CBEF-4A82-BE42-6D7A5FD373FC}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "CE41BD51E00B4F11B77C8F353C0B15C8",
+            "componentName": {
+              "value": "TeamFilter"
+            }
+          },
+          "datasource": {
+            "entityId": "7C829F32CBEF4A82BE426D7A5FD373FC",
+            "categoryList": {
+              "targetItems": [
+                {
+                  "categoryLabel": {
+                    "value": "Senior Teams"
+                  },
+                  "teamTags": {
+                    "targetItems": [
+                      {
+                        "teamOptaName": {
+                          "value": "Men's Senior"
+                        },
+                        "teamOptaId": {
+                          "value": "ck8m1cn23sukwsurgx5qakttk"
+                        },
+                        "headerTitle": {
+                          "value": "Three Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Women's Senior"
+                        },
+                        "teamOptaId": {
+                          "value": "b5hjnvaafo5plphdcoeozkw49"
+                        },
+                        "headerTitle": {
+                          "value": "Lionesses"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Al Ettifaq"
+                        },
+                        "teamOptaId": {
+                          "value": "7dkxxicrwn77jpdfkwpnlnnyn"
+                        },
+                        "headerTitle": {
+                          "value": "Three Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Al Ittihad"
+                        },
+                        "teamOptaId": {
+                          "value": "2kzl64gp8x37bon8tyxojqrr1"
+                        },
+                        "headerTitle": {
+                          "value": "Al Ittihad Club"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Al Nassr"
+                        },
+                        "teamOptaId": {
+                          "value": "57jcqe38hakh2hfit2zsogsb"
+                        },
+                        "headerTitle": {
+                          "value": "Al Nassr FC"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Damac"
+                        },
+                        "teamOptaId": {
+                          "value": "4djrvao40r1vgr4psfl5dzc80"
+                        },
+                        "headerTitle": {
+                          "value": "Damac FC"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "categoryLabel": {
+                    "value": "Youth Teams"
+                  },
+                  "teamTags": {
+                    "targetItems": [
+                      {
+                        "teamOptaName": {
+                          "value": "Men's U21"
+                        },
+                        "teamOptaId": {
+                          "value": "99bq85d1po6q15da3kct1238c"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Men's U20"
+                        },
+                        "teamOptaId": {
+                          "value": "cjswvnp4xja7dif9gz2op9r4d"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Men's U19"
+                        },
+                        "teamOptaId": {
+                          "value": "8byqilhj3z30zkm9h17nd4qfl"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Men's U18"
+                        },
+                        "teamOptaId": {
+                          "value": "dq9upvm5v9y81cqhvfivju5nr"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Men's U17"
+                        },
+                        "teamOptaId": {
+                          "value": "4p54fnh38jynbaf542rfs0146"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Women's U23"
+                        },
+                        "teamOptaId": {
+                          "value": "8bhcub5kxpox92u591qa7s7sm"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Women's U19"
+                        },
+                        "teamOptaId": {
+                          "value": "3wjtsr05y8cjwktuesz2ev00o"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      },
+                      {
+                        "teamOptaName": {
+                          "value": "Women's U17"
+                        },
+                        "teamOptaId": {
+                          "value": "qwoh4oruwsm20vlf3cuw85z6"
+                        },
+                        "headerTitle": {
+                          "value": "Youth Lions"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

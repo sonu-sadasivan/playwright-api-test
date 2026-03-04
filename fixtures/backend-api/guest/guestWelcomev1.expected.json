@@ -1,0 +1,20 @@
+{
+    "heading": "WELCOME",
+    "subHeading": "Get closer to the action than ever, with exclusive content, live match updates and more.",
+    "logo": {
+        "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Logo/FAIcon.svg?iar=0&rev=aeebedd470114ffa8e5cde2b1b32307b&hash=630567E72963B9A1F44DBCF292B4F364",
+        "alt": "logo"
+    },
+    "cta1": {
+        "actionType": "internal",
+        "action": "",
+        "text": "Get started",
+        "url": ""
+    },
+    "cta2": {
+        "actionType": "external",
+        "action": null,
+        "text": "Sign in",
+        "url": "http://signin"
+    }
+}

@@ -1,0 +1,105 @@
+{
+  "name": null,
+  "path": "content-2",
+  "elements": [
+    {
+      "uid": "c3aeec5e-1294-4663-b22b-e7d468d35c3c",
+      "componentName": "Teams",
+      "dataSource": "{DF357EB3-CCF5-4F51-A064-A954D1995697}",
+      "params": {},
+      "fields": {
+        "data": {
+          "componentItem": {
+            "componentId": "26DDB2E30CD543289E5770549001007E",
+            "componentName": {
+              "value": "Teams"
+            }
+          },
+          "datasource": {
+            "entityId": "DF357EB3CCF54F51A064A954D1995697",
+            "teams": {
+              "teamList": [
+                {
+                  "id": {
+                    "value": "eng-three-lions"
+                  },
+                  "name": {
+                    "value": "Three Lions"
+                  },
+                  "description": {
+                    "value": "Adult Men's national team"
+                  },
+                  "logo": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/threelionsicon.png?rev=3cabf8e71f834ea49d885bbcbdc22afd",
+                    "alt": "Three Lions"
+                  },
+                  "joinTeamImage": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+                    "alt": "JoinTeamThreeLions"
+                  }
+                },
+                {
+                  "id": {
+                    "value": "eng-lionesses"
+                  },
+                  "name": {
+                    "value": "Lionesses"
+                  },
+                  "description": {
+                    "value": "Adult Women's national team"
+                  },
+                  "logo": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/lionessesicon.png?rev=713728b38a424b66bebc3bc7d2395f5d",
+                    "alt": "Lionesses"
+                  },
+                  "joinTeamImage": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+                    "alt": "JoinTeamLionesses"
+                  }
+                },
+                {
+                  "id": {
+                    "value": "eng-young-lions"
+                  },
+                  "name": {
+                    "value": "Young Lions"
+                  },
+                  "description": {
+                    "value": "Youth national teams"
+                  },
+                  "logo": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/younglionsicon.png?rev=67d9deb8d0164d30a061f8083e116629",
+                    "alt": "Young Lions"
+                  },
+                  "joinTeamImage": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+                    "alt": "JoinTeamYoungLions"
+                  }
+                },
+                {
+                  "id": {
+                    "value": "eng-para-lions"
+                  },
+                  "name": {
+                    "value": "Para Lions"
+                  },
+                  "description": {
+                    "value": "Disability national teams"
+                  },
+                  "logo": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/TeamIcons/paralionsicon.png?rev=57a745f0337047f2bed5d9e6e47347f2",
+                    "alt": "Para Lions"
+                  },
+                  "joinTeamImage": {
+                    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Onboarding/JoinTeamImages/JT.png?rev=8e6e9fbb472c46f99a779f2c9018643c",
+                    "alt": "JoinTeamParaLions"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

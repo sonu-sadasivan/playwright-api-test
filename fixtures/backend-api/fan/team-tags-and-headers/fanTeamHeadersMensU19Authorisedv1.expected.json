@@ -1,0 +1,103 @@
+{
+  "crest": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/Logo/England.svg?rev=dddd7b62be2a4445aed71c8125b4165d",
+    "alt": "FA Icon"
+  },
+  "backgroundImage": {
+    "src": "https://cdn-test.englandfootball.com/-/media/FanApp/Header/YouthHeader.png?rev=fe7e401de5484d768e349097ad42e4a0",
+    "alt": "YouthHeader"
+  },
+  "teamName": "Youth Lions",
+  "teamTags": [
+    {
+      "tagId": "99bq85d1po6q15da3kct1238c",
+      "tag": "Men's U21",
+      "isDefault": false
+    },
+    {
+      "tagId": "cjswvnp4xja7dif9gz2op9r4d",
+      "tag": "Men's U20",
+      "isDefault": false
+    },
+    {
+      "tagId": "8byqilhj3z30zkm9h17nd4qfl",
+      "tag": "Men's U19",
+      "isDefault": false
+    },
+    {
+      "tagId": "dq9upvm5v9y81cqhvfivju5nr",
+      "tag": "Men's U18",
+      "isDefault": false
+    },
+    {
+      "tagId": "4p54fnh38jynbaf542rfs0146",
+      "tag": "Men's U17",
+      "isDefault": false
+    },
+    {
+      "tagId": "qwoh4oruwsm20vlf3cuw85z6",
+      "tag": "Women's U17",
+      "isDefault": false
+    },
+    {
+      "tagId": "3wjtsr05y8cjwktuesz2ev00o",
+      "tag": "Women's U19",
+      "isDefault": false
+    },
+    {
+      "tagId": "8bhcub5kxpox92u591qa7s7sm",
+      "tag": "Women's U23",
+      "isDefault": false
+    },
+    {
+      "tagId": "4djrvao40r1vgr4psfl5dzc80",
+      "tag": "Damac",
+      "isDefault": false
+    },
+    {
+      "tagId": "o1iwuxbv233ayidxpibbxy59",
+      "tag": "Al Taawoun",
+      "isDefault": false
+    },
+    {
+      "tagId": "2ry1fixv27p3xepazsxcuyoho",
+      "tag": "Al Shabab",
+      "isDefault": false
+    },
+    {
+      "tagId": "aj1bdyuwq8pdwycaa9kba8uni",
+      "tag": "Al Ahli",
+      "isDefault": false
+    },
+    {
+      "tagId": "dgi72jj27o29uizez3ciocdwc",
+      "tag": "Al Hazem",
+      "isDefault": false
+    },
+    {
+      "tagId": "c9swyor08g9pedxpe3n321svu",
+      "tag": "Al Hilal",
+      "isDefault": false
+    },
+    {
+      "tagId": "3syp26wx3cg4oraxo38b58e22",
+      "tag": "NEOM",
+      "isDefault": false
+    },
+    {
+      "tagId": "e8vx5q2foz1r1ytu2mgbfj0m",
+      "tag": "Al Riyadh",
+      "isDefault": false
+    },
+    {
+      "tagId": "90k2kbbkk2cj55yhkivdqn0ym",
+      "tag": "Al Qadsiah",
+      "isDefault": false
+    },
+    {
+      "tagId": "6gjmodlcevrbgbmjlmrx65sui",
+      "tag": "WomensU20",
+      "isDefault": false
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "teamTagId": "ck8m1cn23sukwsurgx5qakttk",
+  "pagination": {
+    "dataSource": "/api/v1/teams/ck8m1cn23sukwsurgx5qakttk/results",
+    "preLoadedCount": 0,
+    "totalCount": 69,
+    "hasMore": true
+  },
+  "results": [
+    {
+      "score": {
+        "home": 2,
+        "away": 0,
+        "ht": {
+          "home": 1,
+          "away": 0
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "1pkstmpqftvk7fgago3erj5lg",
+      "matchPullId": "1pkstmpqftvk7fgago3erj5lg",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "39q1hq42hxjfylxb7xpe9bvf9",
+        "name": "European Qualifiers - FIFA 2026 World Cup"
+      },
+      "matchInfo": {
+        "matchDay": 9,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Group K",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-11-13T19:45:00",
+      "venue": {
+        "name": "Wembley Stadium"
+      },
+      "teams": {
+        "home": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "name": "Serbia",
+          "code": "SRB",
+          "teamRef": "t364",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/serbia-new.png?rev=ab4bfd33ab9a440a89fc239b296ecf70",
+            "alt": "Serbia"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 0,
+        "away": 5,
+        "ht": {
+          "home": 0,
+          "away": 3
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "1n7c7rujwh64qty12rfoxgsno",
+      "matchPullId": "1n7c7rujwh64qty12rfoxgsno",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "39q1hq42hxjfylxb7xpe9bvf9",
+        "name": "European Qualifiers - FIFA 2026 World Cup"
+      },
+      "matchInfo": {
+        "matchDay": 8,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Group K",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-10-14T18:45:00",
+      "venue": {
+        "name": "Daugavas Stadiona"
+      },
+      "teams": {
+        "home": {
+          "name": "Latvia",
+          "code": "LV",
+          "teamRef": "t513",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Latvia.png?rev=d430a7a09a304df2aef7819abc6fceed",
+            "alt": "Latvia"
+          }
+        },
+        "away": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 3,
+        "away": 0,
+        "ht": {
+          "home": 3,
+          "away": 0
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "3jwk5za75uug3pycv70rbumtw",
+      "matchPullId": "3jwk5za75uug3pycv70rbumtw",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "cesdwwnxbc5fmajgroc0hqzy2",
+        "name": "Alzheimer's Society International"
+      },
+      "matchInfo": {
+        "matchDay": 0,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Friendlies 1",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-10-09T18:45:00",
+      "venue": {
+        "name": "Wembley Stadium"
+      },
+      "teams": {
+        "home": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "name": "Wales",
+          "code": "Wal",
+          "teamRef": "t508",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/wales-crest.png?rev=7517bee270684078b345f1d7512e6a08",
+            "alt": "Wales"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 0,
+        "away": 5,
+        "ht": {
+          "home": 0,
+          "away": 2
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "17oqcebl1fo5j4zsbblax7spg",
+      "matchPullId": "17oqcebl1fo5j4zsbblax7spg",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "39q1hq42hxjfylxb7xpe9bvf9",
+        "name": "European Qualifiers - FIFA 2026 World Cup"
+      },
+      "matchInfo": {
+        "matchDay": 6,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Group K",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-09-09T18:45:00",
+      "venue": {
+        "name": "Stadion Rajko Mitic"
+      },
+      "teams": {
+        "home": {
+          "name": "Serbia",
+          "code": "SRB",
+          "teamRef": "t364",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/serbia-new.png?rev=ab4bfd33ab9a440a89fc239b296ecf70",
+            "alt": "Serbia"
+          }
+        },
+        "away": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 2,
+        "away": 0,
+        "ht": {
+          "home": 1,
+          "away": 0
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "xldnzsqknvpbqevvmbmn01ec",
+      "matchPullId": "xldnzsqknvpbqevvmbmn01ec",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "39q1hq42hxjfylxb7xpe9bvf9",
+        "name": "European Qualifiers - FIFA 2026 World Cup"
+      },
+      "matchInfo": {
+        "matchDay": 5,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Group K",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-09-06T16:00:00",
+      "venue": {
+        "name": "Villa Park"
+      },
+      "teams": {
+        "home": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "name": "Andorra",
+          "code": "AND",
+          "teamRef": "t499",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/andorra.png?rev=56bcc7b5382e4c00a214234ba49f95ec",
+            "alt": "Andorra"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 1,
+        "away": 3,
+        "ht": {
+          "home": 1,
+          "away": 1
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "3j8e1qdzerd27oixxwz0okcus",
+      "matchPullId": "3j8e1qdzerd27oixxwz0okcus",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "cesdwwnxbc5fmajgroc0hqzy2",
+        "name": "International Match"
+      },
+      "matchInfo": {
+        "matchDay": 0,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t1226",
+        "seriesGroup": "Friendlies 1",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-06-10T18:45:00",
+      "venue": {
+        "name": "The City Ground"
+      },
+      "teams": {
+        "home": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "name": "Senegal",
+          "code": "SEN",
+          "teamRef": "t1226",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/senegal.png?rev=b8c5e3a3c863429a8a151f1733ea13e9",
+            "alt": "Senegal"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 0,
+        "away": 1,
+        "ht": {
+          "home": 0,
+          "away": 0
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "klsnicpat12hvii9er0f30us",
+      "matchPullId": "klsnicpat12hvii9er0f30us",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "39q1hq42hxjfylxb7xpe9bvf9",
+        "name": "European Qualifiers - FIFA 2026 World Cup"
+      },
+      "matchInfo": {
+        "matchDay": 3,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Group K",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-06-07T16:00:00",
+      "venue": {
+        "name": "RCDE Stadium"
+      },
+      "teams": {
+        "home": {
+          "name": "Andorra",
+          "code": "AND",
+          "teamRef": "t499",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/andorra.png?rev=56bcc7b5382e4c00a214234ba49f95ec",
+            "alt": "Andorra"
+          }
+        },
+        "away": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 3,
+        "away": 0,
+        "ht": {
+          "home": 1,
+          "away": 0
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "ec83syseq0scojxgbon2ltec",
+      "matchPullId": "ec83syseq0scojxgbon2ltec",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "39q1hq42hxjfylxb7xpe9bvf9",
+        "name": "European Qualifiers - FIFA 2026 World Cup"
+      },
+      "matchInfo": {
+        "matchDay": 2,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Group K",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-03-24T19:45:00",
+      "venue": {
+        "name": "Wembley Stadium"
+      },
+      "teams": {
+        "home": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "name": "Latvia",
+          "code": "LV",
+          "teamRef": "t513",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Latvia.png?rev=d430a7a09a304df2aef7819abc6fceed",
+            "alt": "Latvia"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 2,
+        "away": 0,
+        "ht": {
+          "home": 1,
+          "away": 0
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "70w58tj9cfuxvjgikv9849p0",
+      "matchPullId": "70w58tj9cfuxvjgikv9849p0",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "39q1hq42hxjfylxb7xpe9bvf9",
+        "name": "European Qualifiers - FIFA 2026 World Cup"
+      },
+      "matchInfo": {
+        "matchDay": 1,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "Group K",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2025-03-21T19:45:00",
+      "venue": {
+        "name": "Wembley Stadium"
+      },
+      "teams": {
+        "home": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "name": "Albania",
+          "code": "AL",
+          "teamRef": "t534",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/albania.png?rev=158a59f25e86489aa65f1304bda20f93",
+            "alt": "Albania"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    },
+    {
+      "score": {
+        "home": 5,
+        "away": 0,
+        "ht": {
+          "home": 0,
+          "away": 0
+        },
+        "pens": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "id": "czpwm4ggv0gyahdgsag3gh9g4",
+      "matchPullId": "czpwm4ggv0gyahdgsag3gh9g4",
+      "statusId": 3,
+      "status": "Played",
+      "statusCode": "FT",
+      "competition": {
+        "id": "595nsvo7ykvoe690b1e4u5n56",
+        "name": "UEFA Nations League"
+      },
+      "matchInfo": {
+        "matchDay": 6,
+        "matchType": "International cup",
+        "periodId": 14,
+        "period": "FullTime",
+        "periodCode": "FT",
+        "matchWinnerTeamRef": "t114",
+        "seriesGroup": "League B, Group 2",
+        "matchTime": "FT"
+      },
+      "kickoffUtc": "2024-11-17T17:00:00",
+      "venue": {
+        "name": "Wembley Stadium"
+      },
+      "teams": {
+        "home": {
+          "name": "England",
+          "code": "ENG",
+          "teamRef": "t114",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/EnglandMenSeniorCrestFEB2026.png?rev=9dd7037142fb44099576e31cf96fec77",
+            "alt": "EnglandMenSeniorCrest_FEB2026"
+          }
+        },
+        "away": {
+          "name": "Republic of Ireland",
+          "code": "ROI",
+          "teamRef": "t116",
+          "logo": {
+            "src": "https://cdn-test.englandfootball.com/-/media/EnglandFootball/Global/Nations/Crests/Ireland.png?rev=f25630092f1d46e182414eca6ce0b3ff",
+            "alt": "Ireland"
+          }
+        }
+      },
+      "updatedAtUtc": "2026-02-26T10:45:34.07Z",
+      "category": []
+    }
+  ]
+}
